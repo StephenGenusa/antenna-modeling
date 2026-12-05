@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1080" width="1400" height="1080">
+<rect width="1400" height="1080" fill="#fbfaf7"/><g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">The top assembly: where PVC risers actually break</text>
+<text x="60" y="86" font-size="17" fill="#55534e">A single bolt through a thin PVC wall, levered by a whip in wind, is a stress concentration. Spread the load into the wall instead.</text>
+<line x1="430" y1="160" x2="430" y2="250" stroke="#1c1c1a" stroke-width="6"/>
+<line x1="550" y1="180" x2="700" y2="180" stroke="#1c1c1a" stroke-width="1.2"/>
+<text x="716" y="185" font-size="17" font-weight="700" fill="#1c1c1a">Whip</text>
+<text x="716" y="209" font-size="14" fill="#55534e">3/8&#8221;-24 female base &#8212; check the pitch, not the look.</text>
+<rect x="400" y="270" width="60" height="76" rx="8" fill="#9a6b1e" fill-opacity="0.28" stroke="#9a6b1e" stroke-width="2.5"/>
+<line x1="400" y1="282" x2="460" y2="282" stroke="#9a6b1e" stroke-width="2"/>
+<line x1="400" y1="292" x2="460" y2="292" stroke="#9a6b1e" stroke-width="2"/>
+<line x1="400" y1="302" x2="460" y2="302" stroke="#9a6b1e" stroke-width="2"/>
+<line x1="400" y1="312" x2="460" y2="312" stroke="#9a6b1e" stroke-width="2"/>
+<line x1="400" y1="322" x2="460" y2="322" stroke="#9a6b1e" stroke-width="2"/>
+<line x1="400" y1="332" x2="460" y2="332" stroke="#9a6b1e" stroke-width="2"/>
+<line x1="550" y1="300" x2="700" y2="300" stroke="#9a6b1e" stroke-width="1.2"/>
+<text x="716" y="305" font-size="17" font-weight="700" fill="#9a6b1e">Loading coil</text>
+<text x="716" y="329" font-size="14" fill="#55534e">Raised, if you are centre-loading. See D11 for what</text>
+<text x="716" y="349" font-size="14" fill="#55534e">that is actually worth over your ground.</text>
+<rect x="417" y="370" width="26" height="110" fill="#2f5d78" fill-opacity="0.30" stroke="#2f5d78" stroke-width="2.5"/>
+<line x1="550" y1="420" x2="700" y2="420" stroke="#2f5d78" stroke-width="1.2"/>
+<text x="716" y="425" font-size="17" font-weight="700" fill="#2f5d78">Extension: aluminium tube, not steel all-thread</text>
+<text x="716" y="449" font-size="14" fill="#55534e">Buy it, do not build it: Hustler MO-3, 3/8&#8221;-24 male both</text>
+<text x="716" y="469" font-size="14" fill="#55534e">ends, 0.500&#215;0.049 alu tube, 5.9 oz, $54.99. Or stack</text>
+<text x="716" y="489" font-size="14" fill="#55534e">Super Antenna ER1B 12&#8221; sections at $29.99.</text>
+<text x="716" y="509" font-size="14" fill="#55534e">Against steel all-thread: 10.5 oz lighter, +0.1 to +0.65 dB.</text>
+<rect x="360" y="506" width="140" height="18" fill="#8a8781" fill-opacity="0.45" stroke="#1c1c1a" stroke-width="2"/>
+<rect x="384" y="524" width="92" height="26" rx="3" fill="#8a8781" fill-opacity="0.3" stroke="#1c1c1a" stroke-width="2"/>
+<line x1="550" y1="548" x2="700" y2="548" stroke="#1c1c1a" stroke-width="1.2"/>
+<text x="716" y="553" font-size="17" font-weight="700" fill="#1c1c1a">SO-239 stud mount + large fender washers</text>
+<text x="716" y="577" font-size="14" fill="#55534e">Washers both sides, or a backing plate. Never a bare nut</text>
+<text x="716" y="597" font-size="14" fill="#55534e">against the wall &#8212; that is the crack that ends your day.</text>
+<rect x="372" y="560" width="116" height="136" rx="4" fill="#4a6b3c" fill-opacity="0.30" stroke="#4a6b3c" stroke-width="3"/>
+<line x1="372" y1="580" x2="488" y2="588" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="372" y1="594" x2="488" y2="602" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="372" y1="608" x2="488" y2="616" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="372" y1="622" x2="488" y2="630" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="372" y1="636" x2="488" y2="644" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="372" y1="650" x2="488" y2="658" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="372" y1="664" x2="488" y2="672" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="372" y1="678" x2="488" y2="686" stroke="#4a6b3c" stroke-width="1.2"/>
+<line x1="550" y1="618" x2="700" y2="618" stroke="#4a6b3c" stroke-width="1.2"/>
+<text x="716" y="623" font-size="17" font-weight="700" fill="#4a6b3c">Hardwood plug &#8212; driven into the pipe end</text>
+<text x="716" y="647" font-size="14" fill="#55534e">The fix. The bending moment becomes a couple spread</text>
+<text x="716" y="667" font-size="14" fill="#55534e">over inches of wall &#8212; square inches of bearing, against</text>
+<text x="716" y="687" font-size="14" fill="#55534e">0.07 in&#178; for one bolt on one hole. Stud passes THROUGH,</text>
+<text x="716" y="707" font-size="14" fill="#55534e">washer and nut underneath. Seal the plug with epoxy.</text>
+<rect x="372" y="700" width="116" height="230" fill="#8a8781" fill-opacity="0.16" stroke="#1c1c1a" stroke-width="2.5"/>
+<line x1="390" y1="700" x2="390" y2="930" stroke="#8a8781" stroke-width="1.5"/>
+<line x1="470" y1="700" x2="470" y2="930" stroke="#8a8781" stroke-width="1.5"/>
+<line x1="550" y1="790" x2="700" y2="790" stroke="#55534e" stroke-width="1.2"/>
+<text x="716" y="795" font-size="17" font-weight="700" fill="#55534e">1-1/2&#8221; furniture-grade PVC riser</text>
+<text x="716" y="819" font-size="14" fill="#55534e">Formufit 1-1/2&#8221; &#215; 5 ft: 1.900&#8221; OD, 1.610&#8221; ID.</text>
+<text x="716" y="839" font-size="14" fill="#55534e">3.55&#215; stiffer than 1&#8221; for 0.9 lb more.</text>
+<text x="716" y="859" font-size="14" fill="#55534e">UV-stabilised, and no printed lettering on it.</text>
+<rect x="716" y="920" width="616" height="126" rx="6" fill="#b0442a" fill-opacity="0.08" stroke="#b0442a" stroke-width="2"/>
+<text x="736" y="950" font-size="16" font-weight="700" fill="#b0442a">The other three fixes, weakest last</text>
+<text x="736" y="978" font-size="14" fill="#55534e">2.&#160;&#160;Aluminium sleeve epoxied into the top 6&#8221;</text>
+<text x="736" y="1002" font-size="14" fill="#55534e">3.&#160;&#160;Mount through a Formufit end cap, backing plates both sides</text>
+<text x="736" y="1026" font-size="14" fill="#55534e">4.&#160;&#160;A plate-style mount clamped around the pipe, not bolted through</text>
+<text x="60" y="1062" font-size="13" fill="#8a8781">Exploded vertically; parts are not to relative scale.</text>
+</g></svg>

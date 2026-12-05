@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" width="1056" height="816">
+<rect width="1056" height="816" fill="#ffffff"/><g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<line x1="528" y1="0" x2="528" y2="816" stroke="#c9c6bf" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="20" y="30" font-size="19.0" font-weight="700" fill="#141413">FIELD DEPLOY</text>
+<text x="508" y="30" font-size="9.8" fill="#78756f" text-anchor="end">FRONT &#183; how to put it up</text>
+<line x1="20" y1="37" x2="508" y2="37" stroke="#141413" stroke-width="2"/>
+<text x="20" y="56" font-size="14.4" font-weight="700" fill="#a83a22">SEQUENCE &#8212; the order is the trick</text>
+<rect x="20" y="62" width="488" height="119" rx="3" fill="#a83a22" fill-opacity="0.06" stroke="#a83a22" stroke-width="1.3"/>
+<text x="27" y="77" font-size="10.9" fill="#141413" font-weight="700">1.  Pick the spot. Check what THIS park allows.</text>
+<text x="27" y="93.5" font-size="10.9" fill="#a83a22" font-weight="700">2.  GROUND SYSTEM FIRST &#8212; before anything else.</text>
+<text x="27" y="110.0" font-size="10.9" fill="#141413" font-weight="700">3.  Riser up. Guy it.</text>
+<text x="27" y="126.5" font-size="10.9" fill="#141413" font-weight="700">4.  Whip, coil, feedpoint. Check thread pitch.</text>
+<text x="27" y="143.0" font-size="10.9" fill="#141413" font-weight="700">5.  Choke at feedpoint. Coax away perpendicular.</text>
+<text x="27" y="159.5" font-size="10.9" fill="#a83a22" font-weight="700">6.  NOW tune. Cut long, fold back.</text>
+<text x="20" y="195.0" font-size="14.4" font-weight="700" fill="#3f5f33">RADIAL TIP HEIGHT (ft)</text>
+<rect x="20" y="201.0" width="488" height="134" rx="3" fill="#3f5f33" fill-opacity="0.06" stroke="#3f5f33" stroke-width="1.3"/>
+<text x="27" y="216.0" font-size="9.8" fill="#141413" font-weight="700">Band</text>
+<text x="86" y="216.0" font-size="9.8" fill="#141413" font-weight="700">0.03&#955;</text>
+<text x="163" y="216.0" font-size="9.8" fill="#141413" font-weight="700">0.05&#955;</text>
+<text x="240" y="216.0" font-size="9.8" fill="#141413" font-weight="700">0.1&#955;</text>
+<line x1="27" y1="222.4" x2="501" y2="222.4" stroke="#c9c6bf" stroke-width="1"/>
+<text x="27" y="237.4" font-size="10.3" fill="#46443f" font-weight="400">80 m</text>
+<text x="86" y="237.4" font-size="10.3" fill="#46443f" font-weight="400">7.9</text>
+<text x="163" y="237.4" font-size="10.3" fill="#46443f" font-weight="400">13</text>
+<text x="240" y="237.4" font-size="10.3" fill="#46443f" font-weight="400">26</text>
+<text x="27" y="252.8" font-size="10.3" fill="#141413" font-weight="700">40 m</text>
+<text x="86" y="252.8" font-size="10.3" fill="#141413" font-weight="700">4.1</text>
+<text x="163" y="252.8" font-size="10.3" fill="#141413" font-weight="700">6.9</text>
+<text x="240" y="252.8" font-size="10.3" fill="#141413" font-weight="700">14</text>
+<text x="27" y="268.2" font-size="10.3" fill="#141413" font-weight="700">20 m</text>
+<text x="86" y="268.2" font-size="10.3" fill="#141413" font-weight="700">2.1</text>
+<text x="163" y="268.2" font-size="10.3" fill="#141413" font-weight="700">3.5</text>
+<text x="240" y="268.2" font-size="10.3" fill="#141413" font-weight="700">7.0</text>
+<text x="27" y="283.59999999999997" font-size="10.3" fill="#46443f" font-weight="400">15 m</text>
+<text x="86" y="283.59999999999997" font-size="10.3" fill="#46443f" font-weight="400">1.4</text>
+<text x="163" y="283.59999999999997" font-size="10.3" fill="#46443f" font-weight="400">2.3</text>
+<text x="240" y="283.59999999999997" font-size="10.3" fill="#46443f" font-weight="400">4.6</text>
+<text x="27" y="298.99999999999994" font-size="10.3" fill="#46443f" font-weight="400">10 m</text>
+<text x="86" y="298.99999999999994" font-size="10.3" fill="#46443f" font-weight="400">1.0</text>
+<text x="163" y="298.99999999999994" font-size="10.3" fill="#46443f" font-weight="400">1.7</text>
+<text x="240" y="298.99999999999994" font-size="10.3" fill="#46443f" font-weight="400">3.5</text>
+<text x="27" y="317.3999999999999" font-size="9.6" fill="#46443f" font-weight="400">Tip height decouples you. Single radial &#8594; use 0.1&#955;.</text>
+<text x="20" y="348.5999999999999" font-size="14.4" font-weight="700" fill="#27536b">RADIALS</text>
+<rect x="20" y="354.5999999999999" width="488" height="173" rx="3" fill="#27536b" fill-opacity="0.06" stroke="#27536b" stroke-width="1.3"/>
+<text x="27" y="369.5999999999999" font-size="10.9" fill="#a83a22" font-weight="700">ELEVATE THEM. 4 elevated &#8776; 64 on the ground.</text>
+<text x="27" y="386.0999999999999" font-size="10.1" fill="#46443f" font-weight="400">1 radial: 0.77 dB toward it, 3.34 dB OFF THE BACK.</text>
+<text x="27" y="401.7999999999999" font-size="10.3" fill="#3f5f33" font-weight="700">Only TWO? Put them OPPOSITE, not at 90&#176; &#8212; in line they cancel.</text>
+<text x="27" y="417.6999999999999" font-size="10.1" fill="#3f5f33" font-weight="700">PRECUT radials per band. TUNE WITH THE WHIP, not the radials.</text>
+<text x="27" y="433.39999999999986" font-size="9.8" fill="#27536b" font-weight="400">Radial ft: 40m 33 &#183; 30m 23.5 &#183; 20m 16.5 &#183; 17m 12.5 &#183; 15m 10.2 &#183; 10m 6.4</text>
+<text x="27" y="448.79999999999984" font-size="9.4" fill="#78756f" font-weight="400">Those are ends SLOPED to ~20 in. FLAT at 5 ft: 246/f (10 m = 8.7 ft).</text>
+<text x="27" y="463.79999999999984" font-size="9.6" fill="#27536b" font-weight="700">Write down the whip length per band &#8212; next time is a recall, not a tune.</text>
+<text x="27" y="478.99999999999983" font-size="9.6" fill="#a83a22" font-weight="700">PEAK gain barely moves; loss is BEHIND you. 1 radial = 4x as twitchy.</text>
+<text x="27" y="494.1999999999998" font-size="10.0" fill="#a83a22" font-weight="700">40 m radials are a HALF WAVE on 20 m &#8212; carry a 20 m set (16.5 / 17.4 flat).</text>
+<text x="27" y="509.79999999999984" font-size="10.1" fill="#a83a22" font-weight="700">No ground stake at the junction &#8212; 0.5 dB WORSE (NEC).</text>
+<text x="20" y="541.4999999999999" font-size="14.4" font-weight="700" fill="#8a5e12">GROUND SCREEN OR CLOTH &#8212; 4&#215;6 ft panels</text>
+<rect x="20" y="547.4999999999999" width="488" height="118" rx="3" fill="#8a5e12" fill-opacity="0.06" stroke="#8a5e12" stroke-width="1.3"/>
+<text x="27" y="562.4999999999999" font-size="9.8" fill="#141413" font-weight="700">Band</text>
+<text x="89" y="562.4999999999999" font-size="9.8" fill="#141413" font-weight="700">0.1&#955; radius</text>
+<text x="190" y="562.4999999999999" font-size="9.8" fill="#141413" font-weight="700">Area</text>
+<text x="278" y="562.4999999999999" font-size="9.8" fill="#141413" font-weight="700">Cloths</text>
+<line x1="27" y1="568.8999999999999" x2="501" y2="568.8999999999999" stroke="#c9c6bf" stroke-width="1"/>
+<text x="27" y="583.8999999999999" font-size="10.3" fill="#46443f" font-weight="400">20 m</text>
+<text x="89" y="583.8999999999999" font-size="10.3" fill="#46443f" font-weight="400">7 ft</text>
+<text x="190" y="583.8999999999999" font-size="10.3" fill="#46443f" font-weight="400">152 ft&#178;</text>
+<text x="278" y="583.8999999999999" font-size="10.3" fill="#46443f" font-weight="400">6</text>
+<text x="27" y="599.2999999999998" font-size="10.3" fill="#141413" font-weight="700">10 m</text>
+<text x="89" y="599.2999999999998" font-size="10.3" fill="#141413" font-weight="700">3.5 ft</text>
+<text x="190" y="599.2999999999998" font-size="10.3" fill="#141413" font-weight="700">37 ft&#178;</text>
+<text x="278" y="599.2999999999998" font-size="10.3" fill="#141413" font-weight="700">1.5</text>
+<text x="27" y="617.6999999999998" font-size="9.6" fill="#8a5e12" font-weight="700">What a cloth BUYS (ARRL V1 Fig 3.19): 1 panel = +1.2 dB on 10 m,</text>
+<text x="27" y="632.8999999999999" font-size="9.6" fill="#8a5e12" font-weight="700">+0.8 on 20 m, +0.0 on 80 m. Max any screen can give a &#955;/4 whip: 2.8 dB.</text>
+<text x="27" y="648.0999999999999" font-size="9.4" fill="#46443f" font-weight="400">Bond every 6&#8211;12&#8221;. One hook-and-loop closure = 35x the cloth.</text>
+<text x="20" y="679.0999999999999" font-size="14.4" font-weight="700" fill="#27536b">GEOMETRY &#8212; shape matters far less than height</text>
+<rect x="20" y="685.0999999999999" width="488" height="80" rx="3" fill="#27536b" fill-opacity="0.06" stroke="#27536b" stroke-width="1.3"/>
+<text x="27" y="700.0999999999999" font-size="10.4" fill="#141413" font-weight="700">Base at ground, tips raised 48&#8221;:  &#8722;0.47 dB</text>
+<text x="27" y="716.0999999999999" font-size="10.4" fill="#141413" font-weight="700">Half-length radials + inductor:  &#8722;0.36 dB</text>
+<text x="27" y="732.0999999999999" font-size="10.4" fill="#a83a22" font-weight="700">Four radials lying ON the ground:  &#8722;5.19 dB</text>
+<text x="27" y="748.0999999999999" font-size="9.4" fill="#27536b" font-weight="700">Off the ground ~5 dB. Shape under 1 dB.</text>
+<text x="20" y="800" font-size="9.2" fill="#78756f">Ground system first. Tune last. Count your stakes before you leave.</text>
+<text x="548" y="30" font-size="19.0" font-weight="700" fill="#141413">FIELD DEPLOY</text>
+<text x="1036" y="30" font-size="9.8" fill="#78756f" text-anchor="end">BACK &#183; should I, and why is it wrong</text>
+<line x1="548" y1="37" x2="1036" y2="37" stroke="#141413" stroke-width="2"/>
+<text x="548" y="56" font-size="14.4" font-weight="700" fill="#27536b">WHICH RADIATOR? (&#955;/4 &#183; 5/8 &#955; &#183; EFHW)</text>
+<rect x="548" y="62" width="488" height="94" rx="3" fill="#27536b" fill-opacity="0.06" stroke="#27536b" stroke-width="1.3"/>
+<text x="555" y="77" font-size="10.1" fill="#3f5f33" font-weight="700">40 m + tree/mast &#8594; EFHW/wire wins high angles (45&#8211;90&#176;).</text>
+<text x="555" y="92.7" font-size="10.1" fill="#27536b" font-weight="700">No tree: &#955;/4 whip (80&#8211;6 m); 5/8 &#955; on 12/10 m (24.7/21.8 ft).</text>
+<text x="555" y="108.4" font-size="9.9" fill="#a83a22" font-weight="700">EFHW choke rule: choke at box ONLY with counterpoise</text>
+<text x="555" y="123.9" font-size="9.9" fill="#a83a22" font-weight="700">(13 ft 40/20 m, 7 ft 15/10 m); NEVER choke at box alone.</text>
+<text x="555" y="139.4" font-size="9.5" fill="#46443f" font-weight="400">POTA has NO antenna rule. Stakes governed separately.</text>
+<text x="548" y="170.5" font-size="14.4" font-weight="700" fill="#a83a22">SWR MISBEHAVING? IN THIS ORDER</text>
+<rect x="548" y="176.5" width="488" height="160" rx="3" fill="#a83a22" fill-opacity="0.06" stroke="#a83a22" stroke-width="1.3"/>
+<text x="555" y="191.5" font-size="10.9" fill="#141413" font-weight="700">1.  Move the coax. Does SWR shift?</text>
+<text x="555" y="208.0" font-size="9.8" fill="#a83a22" font-weight="400">     &#8594; common-mode. Choke at the FEEDPOINT.</text>
+<text x="555" y="223.4" font-size="10.9" fill="#141413" font-weight="700">2.  Touch one radial. Does it shift?</text>
+<text x="555" y="239.9" font-size="9.8" fill="#a83a22" font-weight="400">     &#8594; too few radials. Add more, shorter.</text>
+<text x="555" y="255.3" font-size="10.9" fill="#141413" font-weight="700">3.  Is the dip broad and shallow?</text>
+<text x="555" y="271.8" font-size="9.8" fill="#a83a22" font-weight="400">     &#8594; that is LOSS, not a good match.</text>
+<text x="555" y="287.2" font-size="10.9" fill="#141413" font-weight="700">4.  Using a tuner? FEEL IT after a long transmission.</text>
+<text x="555" y="303.7" font-size="9.8" fill="#a83a22" font-weight="400">     &#8594; warm = watts. Ten tunings of ONE load all read 1:1,</text>
+<text x="555" y="319.09999999999997" font-size="9.6" fill="#a83a22" font-weight="400">     spanning 0.17&#8211;8.5 dB. Use the SMALLEST inductance.</text>
+<text x="548" y="350.29999999999995" font-size="14.4" font-weight="700" fill="#3f5f33">TRIMMING &#8212; FOLD, DO NOT CUT</text>
+<rect x="548" y="356.29999999999995" width="488" height="98" rx="3" fill="#3f5f33" fill-opacity="0.06" stroke="#3f5f33" stroke-width="1.3"/>
+<text x="555" y="371.29999999999995" font-size="10.9" fill="#141413" font-weight="700">Fold the tail back PARALLEL, 1&#8211;2 cm clear, secured.</text>
+<text x="555" y="387.79999999999995" font-size="10.9" fill="#a83a22" font-weight="700">Do NOT twist it around the wire. NEVER coil it.</text>
+<text x="555" y="404.29999999999995" font-size="10.3" fill="#46443f" font-weight="400">Per inch off EVERY radial, 40 m: 1 &#8776; 9 kHz &#183; 2 &#8776; 6 &#183; 4 &#8776; 3</text>
+<text x="555" y="420.19999999999993" font-size="10.3" fill="#46443f" font-weight="400">Tuned in the folded configuration ONLY.</text>
+<text x="555" y="436.0999999999999" font-size="10.3" fill="#46443f" font-weight="400">Retune if you move the ground system or the height.</text>
+<text x="548" y="467.9999999999999" font-size="14.4" font-weight="700" fill="#a83a22">SAFETY &#8212; RADIAL TIP VOLTAGE (V RMS)</text>
+<rect x="548" y="473.9999999999999" width="488" height="180" rx="3" fill="#a83a22" fill-opacity="0.06" stroke="#a83a22" stroke-width="1.3"/>
+<text x="555" y="488.9999999999999" font-size="9.8" fill="#141413" font-weight="700">Radials</text>
+<text x="623" y="488.9999999999999" font-size="9.8" fill="#141413" font-weight="700">5 W</text>
+<text x="687" y="488.9999999999999" font-size="9.8" fill="#141413" font-weight="700">100 W</text>
+<text x="759" y="488.9999999999999" font-size="9.8" fill="#141413" font-weight="700">1 kW</text>
+<line x1="555" y1="495.39999999999986" x2="1029" y2="495.39999999999986" stroke="#c9c6bf" stroke-width="1"/>
+<text x="555" y="510.39999999999986" font-size="10.3" fill="#141413" font-weight="700">1</text>
+<text x="623" y="510.39999999999986" font-size="10.3" fill="#141413" font-weight="700">416</text>
+<text x="687" y="510.39999999999986" font-size="10.3" fill="#141413" font-weight="700">1,860</text>
+<text x="759" y="510.39999999999986" font-size="10.3" fill="#141413" font-weight="700">5,880</text>
+<text x="555" y="525.7999999999998" font-size="10.3" fill="#46443f" font-weight="400">2</text>
+<text x="623" y="525.7999999999998" font-size="10.3" fill="#46443f" font-weight="400">208</text>
+<text x="687" y="525.7999999999998" font-size="10.3" fill="#46443f" font-weight="400">930</text>
+<text x="759" y="525.7999999999998" font-size="10.3" fill="#46443f" font-weight="400">2,940</text>
+<text x="555" y="541.1999999999998" font-size="10.3" fill="#46443f" font-weight="400">3</text>
+<text x="623" y="541.1999999999998" font-size="10.3" fill="#46443f" font-weight="400">139</text>
+<text x="687" y="541.1999999999998" font-size="10.3" fill="#46443f" font-weight="400">620</text>
+<text x="759" y="541.1999999999998" font-size="10.3" fill="#46443f" font-weight="400">1,960</text>
+<text x="555" y="556.5999999999998" font-size="10.3" fill="#46443f" font-weight="400">4</text>
+<text x="623" y="556.5999999999998" font-size="10.3" fill="#46443f" font-weight="400">104</text>
+<text x="687" y="556.5999999999998" font-size="10.3" fill="#46443f" font-weight="400">465</text>
+<text x="759" y="556.5999999999998" font-size="10.3" fill="#46443f" font-weight="400">1,470</text>
+<text x="555" y="574.9999999999998" font-size="9.8" fill="#a83a22" font-weight="700">ONE radial at 100 W &#8776; FOUR at legal limit. QRP is not safe.</text>
+<text x="555" y="590.3999999999997" font-size="9.4" fill="#46443f" font-weight="400">Sounds high? A half-wave DIPOLE at 5 W is ~200 V at its tips.</text>
+<text x="555" y="605.3999999999997" font-size="9.8" fill="#a83a22" font-weight="400">Insulator at every tip. Solder ball over the end. Rope it off.</text>
+<text x="555" y="620.7999999999997" font-size="10.1" fill="#46443f" font-weight="400">A folded tail makes the FOLD the high-voltage end. Flag guys.</text>
+<text x="555" y="636.4999999999998" font-size="10.3" fill="#a83a22" font-weight="700">Look UP before extending a 17 ft whip. POWER LINES.</text>
+<text x="548" y="668.3999999999997" font-size="14.4" font-weight="700" fill="#27536b">PACK CHECK</text>
+<rect x="548" y="674.3999999999997" width="488" height="107" rx="3" fill="#27536b" fill-opacity="0.06" stroke="#27536b" stroke-width="1.3"/>
+<text x="555" y="689.3999999999997" font-size="9.3" fill="#a83a22" font-weight="700">COAX % power lost, 25/50 ft, on 20 m: LMR-400 3/5 &#183; RG-213 4/8 &#183;</text>
+<text x="555" y="704.2999999999997" font-size="9.3" fill="#a83a22" font-weight="700">RG-8X 8/15 &#183; RG-58 9/18 &#183; RG-174 16/30. On 10 m roughly double.</text>
+<text x="555" y="719.1999999999997" font-size="9.3" fill="#3f5f33" font-weight="700">Length: choke first, then SHORT. 28&#8211;30 ft clears &#955;/2 on all bands</text>
+<text x="555" y="734.0999999999997" font-size="9.3" fill="#3f5f33" font-weight="700">(free-space &#955;, no VF); 25 and 50 ft both sit near one.</text>
+<text x="555" y="748.9999999999997" font-size="9.6" fill="#46443f" font-weight="400">Radials on winders &#183; screen/cloth &#183; stakes &#183; riser &#183; guys &#183; tensioners</text>
+<text x="555" y="764.1999999999997" font-size="9.6" fill="#46443f" font-weight="400">Whip &#183; coil &#183; thread adapters &#183; insulators &#183; choke &#183; coax &#183; analyser</text>
+<text x="548" y="800" font-size="9.2" fill="#78756f">CONFIG A = &#955;/4 whip on 20/15/10, no coil. CONFIG B = loaded, 40/80.</text>
+</g></svg>

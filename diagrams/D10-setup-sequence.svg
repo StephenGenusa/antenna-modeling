@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860">
+<rect width="1400" height="860" fill="#fbfaf7"/><g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">Five minutes, in the order that matters</text>
+<text x="60" y="86" font-size="17" fill="#55534e">The sequence is not arbitrary: the ground system changes your tuning, so it goes down before you touch the analyser.</text>
+<rect x="60" y="170" width="400" height="150" rx="8" fill="#2f5d78" fill-opacity="0.09" stroke="#2f5d78" stroke-width="2.5"/>
+<circle cx="100" cy="210" r="24" fill="#2f5d78"/>
+<text x="100" y="219" font-size="24" font-weight="700" fill="#fbfaf7" text-anchor="middle">1</text>
+<text x="138" y="218" font-size="19" font-weight="700" fill="#2f5d78">Choose the spot</text>
+<text x="80" y="260" font-size="15" fill="#55534e">Trees or no trees, and what the park allows.</text>
+<text x="80" y="282" font-size="15" fill="#55534e">Check stakes separately from tree attachment.</text>
+<path d="M468,245.0 L494,245.0" stroke="#8a8781" stroke-width="2"/>
+<path d="M487,239.0 L495,245.0 L487,251.0" fill="none" stroke="#8a8781" stroke-width="2"/>
+<rect x="510" y="170" width="400" height="150" rx="8" fill="#b0442a" fill-opacity="0.09" stroke="#b0442a" stroke-width="2.5"/>
+<circle cx="550" cy="210" r="24" fill="#b0442a"/>
+<text x="550" y="219" font-size="24" font-weight="700" fill="#fbfaf7" text-anchor="middle">2</text>
+<text x="588" y="218" font-size="19" font-weight="700" fill="#b0442a">Ground system FIRST</text>
+<text x="530" y="260" font-size="15" fill="#55534e">Radials, screen or cloth. Shorter and more beats</text>
+<text x="530" y="282" font-size="15" fill="#55534e">longer and fewer: 8 &#215; 12 ft over 4 &#215; 25 ft.</text>
+<path d="M918,245.0 L944,245.0" stroke="#8a8781" stroke-width="2"/>
+<path d="M937,239.0 L945,245.0 L937,251.0" fill="none" stroke="#8a8781" stroke-width="2"/>
+<rect x="960" y="170" width="400" height="150" rx="8" fill="#4a6b3c" fill-opacity="0.09" stroke="#4a6b3c" stroke-width="2.5"/>
+<circle cx="1000" cy="210" r="24" fill="#4a6b3c"/>
+<text x="1000" y="219" font-size="24" font-weight="700" fill="#fbfaf7" text-anchor="middle">3</text>
+<text x="1038" y="218" font-size="19" font-weight="700" fill="#4a6b3c">Riser up, and guy it</text>
+<text x="980" y="260" font-size="15" fill="#55534e">One guy set turns a cantilever into a strut.</text>
+<text x="980" y="282" font-size="15" fill="#55534e">What is left of the sway is guy stretch.</text>
+<rect x="60" y="400" width="400" height="150" rx="8" fill="#9a6b1e" fill-opacity="0.09" stroke="#9a6b1e" stroke-width="2.5"/>
+<circle cx="100" cy="440" r="24" fill="#9a6b1e"/>
+<text x="100" y="449" font-size="24" font-weight="700" fill="#fbfaf7" text-anchor="middle">4</text>
+<text x="138" y="448" font-size="19" font-weight="700" fill="#9a6b1e">Whip, coil, feedpoint</text>
+<text x="80" y="490" font-size="15" fill="#55534e">Check the thread pitch before you turn anything.</text>
+<text x="80" y="512" font-size="15" fill="#55534e">Hand tight then snug &#8212; load rides the shoulder.</text>
+<path d="M468,475.0 L494,475.0" stroke="#8a8781" stroke-width="2"/>
+<path d="M487,469.0 L495,475.0 L487,481.0" fill="none" stroke="#8a8781" stroke-width="2"/>
+<rect x="510" y="400" width="400" height="150" rx="8" fill="#2f5d78" fill-opacity="0.09" stroke="#2f5d78" stroke-width="2.5"/>
+<circle cx="550" cy="440" r="24" fill="#2f5d78"/>
+<text x="550" y="449" font-size="24" font-weight="700" fill="#fbfaf7" text-anchor="middle">5</text>
+<text x="588" y="448" font-size="19" font-weight="700" fill="#2f5d78">Choke, then route coax away</text>
+<text x="530" y="490" font-size="15" fill="#55534e">&#8805;5 k&#937; at the feedpoint. Run the coax away</text>
+<text x="530" y="512" font-size="15" fill="#55534e">perpendicular to the radial, not along it.</text>
+<path d="M918,475.0 L944,475.0" stroke="#8a8781" stroke-width="2"/>
+<path d="M937,469.0 L945,475.0 L937,481.0" fill="none" stroke="#8a8781" stroke-width="2"/>
+<rect x="960" y="400" width="400" height="150" rx="8" fill="#b0442a" fill-opacity="0.09" stroke="#b0442a" stroke-width="2.5"/>
+<circle cx="1000" cy="440" r="24" fill="#b0442a"/>
+<text x="1000" y="449" font-size="24" font-weight="700" fill="#fbfaf7" text-anchor="middle">6</text>
+<text x="1038" y="448" font-size="19" font-weight="700" fill="#b0442a">NOW tune</text>
+<text x="980" y="490" font-size="15" fill="#55534e">Cut 2&#8211;3% long, fold back to resonance.</text>
+<text x="980" y="512" font-size="15" fill="#55534e">Fold, never coil. Retune if you move anything.</text>
+<rect x="60" y="640" width="1280" height="112" rx="6" fill="#b0442a" fill-opacity="0.08" stroke="#b0442a" stroke-width="2"/>
+<text x="82" y="672" font-size="19" font-weight="700" fill="#b0442a">Why the order is the whole trick</text>
+<text x="82" y="702" font-size="15" fill="#55534e">Adding radials or a screen raises the antenna&#8217;s capacitance to a much better ground plane. That lowers feedpoint impedance and shifts resonance.</text>
+<text x="82" y="726" font-size="15" fill="#55534e">Tune before the ground system is down and you will tune twice. Tune after, and you tune once &#8212; then leave it alone.</text>
+<text x="60" y="842" font-size="13" fill="#8a8781">Pack-down is the same list backwards. Count your stakes before you leave &#8212; Leave No Trace includes the hardware.</text>
+</g></svg>

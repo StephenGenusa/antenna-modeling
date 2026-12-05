@@ -1,0 +1,56 @@
+.venv/
+__pycache__/
+*.pyc
+build/*
+!build/antenna-designer.html
+.claude/
+.~lock.*#
+
+# Local-only third-party sources, private session artifacts, and internal docs (excluded from GitHub)
+research/sources/
+research/image-manifest.md
+research/relevance-audit.md
+research/sourcing-audit.md
+research/book-audit.md
+OpenRouter Chat Sat Aug 22 2026.json
+resume.sh
+sweep/efhw_twins7.log
+sweep/options.xlsx
+docs/
+
+# Added 2026-10-18: large, derived, or third-party material that must not enter history
+sweep/results.sqlite
+sweep/results.sqlite-shm
+sweep/results.sqlite-wal
+sweep/results.xlsx
+sweep/logs/
+external/
+research/.sourceindex.txt
+research/sources/books/
+research/booktext/
+.claude/worktrees/
+
+# EFHW pilot database (sweep/efhw_run.py), 2026-10-19
+sweep/efhw.sqlite
+sweep/efhw.sqlite-shm
+sweep/efhw.sqlite-wal
+sweep/efhw_matrix.sqlite
+sweep/efhw_matrix.sqlite-shm
+sweep/efhw_matrix.sqlite-wal
+sweep/efhw_matrix.sqlite-journal
+
+# EFHW counterpoise-length pilot database (sweep/efhw_cplen.py), 2026-11-03
+sweep/efhw_cplen.sqlite
+sweep/efhw_cplen.sqlite-shm
+sweep/efhw_cplen.sqlite-wal
+sweep/efhw_cplen.sqlite-journal
+
+# run kit (run_kit.py): packed kits and returned results
+antenna-run-kit-*/
+antenna-run-kit-*.tar.gz
+results-*.tar
+sweep/results_fine.sqlite
+sweep/results_fine.sqlite-shm
+sweep/results_fine.sqlite-wal
+sweep/results_fine.sqlite.backup
+sweep/*.sqlite.before-*

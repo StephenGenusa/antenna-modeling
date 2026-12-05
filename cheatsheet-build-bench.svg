@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 1056" width="816" height="1056">
+<rect width="816" height="1056" fill="#ffffff"/><g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="30" y="34" font-size="21" font-weight="700" fill="#141413">PORTABLE HF ANTENNAS &#183; BUILD BENCH</text>
+<text x="786" y="34" font-size="10" fill="#7d7a75" text-anchor="end">v2.0 &#183; &#955;/4, 5/8 &#955; &amp; EFHW &#183; decisions at home</text>
+<line x1="30" y1="42" x2="786" y2="42" stroke="#141413" stroke-width="2"/>
+<text x="30" y="60" font-size="12" font-weight="700" fill="#a83a22">THREADS &#8212; check the pitch, not the look</text>
+<rect x="30" y="66" width="366" height="168" rx="3" fill="#a83a22" fill-opacity="0.06" stroke="#a83a22" stroke-width="1.3"/>
+<text x="38" y="81" font-size="9" fill="#141413" font-weight="700">Thread</text>
+<text x="134" y="81" font-size="9" fill="#141413" font-weight="700">Major &#8709;</text>
+<text x="198" y="81" font-size="9" fill="#141413" font-weight="700">Pitch</text>
+<text x="254" y="81" font-size="9" fill="#141413" font-weight="700">Where</text>
+<line x1="38" y1="86" x2="388" y2="86" stroke="#c9c6bf" stroke-width="1"/>
+<text x="38" y="101" font-size="9.5" fill="#4a4845" font-weight="400">3/8&#8221;-24 UNF</text>
+<text x="134" y="101" font-size="9" fill="#4a4845" font-weight="400">0.3750&#8221;</text>
+<text x="198" y="101" font-size="9" fill="#4a4845" font-weight="400">24 TPI</text>
+<text x="254" y="101" font-size="9" fill="#4a4845" font-weight="400">US antenna standard</text>
+<text x="38" y="115" font-size="9.5" fill="#4a4845" font-weight="400">3/8&#8221;-16 UNC</text>
+<text x="134" y="115" font-size="9" fill="#4a4845" font-weight="400">0.3750&#8221;</text>
+<text x="198" y="115" font-size="9" fill="#4a4845" font-weight="400">16 TPI</text>
+<text x="254" y="115" font-size="9" fill="#4a4845" font-weight="400">all-thread; tripod</text>
+<text x="38" y="129" font-size="9.5" fill="#4a4845" font-weight="400">M10&#215;1.0</text>
+<text x="134" y="129" font-size="9" fill="#4a4845" font-weight="400">0.3937&#8221;</text>
+<text x="198" y="129" font-size="9" fill="#4a4845" font-weight="400">1.0 mm</text>
+<text x="254" y="129" font-size="9" fill="#4a4845" font-weight="400">Gabil, Japanese</text>
+<text x="38" y="143" font-size="9.5" fill="#4a4845" font-weight="400">M10&#215;1.5</text>
+<text x="134" y="143" font-size="9" fill="#4a4845" font-weight="400">0.3937&#8221;</text>
+<text x="198" y="143" font-size="9" fill="#4a4845" font-weight="400">1.5 mm</text>
+<text x="254" y="143" font-size="9" fill="#4a4845" font-weight="400">China-made whips</text>
+<text x="38" y="161" font-size="9" fill="#a83a22" font-weight="700">Cross-threading pairs: 3/8-24 vs 3/8-16 &#183; 3/8-24 vs M10&#215;1.0</text>
+<text x="38" y="175.2" font-size="9" fill="#a83a22" font-weight="700">&#183; M10&#215;1.0 vs M10&#215;1.5 (Gabil warns about this one by name)</text>
+<text x="38" y="189.39999999999998" font-size="9" fill="#4a4845" font-weight="400">M10&#215;1.25 is not used in ham gear. &#8220;M10&#8221; with no pitch is the hazard.</text>
+<text x="38" y="203.59999999999997" font-size="9" fill="#a83a22" font-weight="700">The thread belongs to the PART, not the brand. Gabil ships 3/8-24, M10,</text>
+<text x="38" y="217.79999999999995" font-size="9" fill="#a83a22" font-weight="700">and products with BOTH (GRA-RPG: 3/8-24 mount + M10 whip). Count adapters.</text>
+<text x="30" y="246.99999999999994" font-size="12" font-weight="700" fill="#27536b">RISER STIFFNESS &#8212; 5 ft section</text>
+<rect x="30" y="252.99999999999994" width="366" height="154" rx="3" fill="#27536b" fill-opacity="0.06" stroke="#27536b" stroke-width="1.3"/>
+<text x="38" y="267.99999999999994" font-size="9" fill="#141413" font-weight="700">Material</text>
+<text x="214" y="267.99999999999994" font-size="9" fill="#141413" font-weight="700">E&#183;I lb&#183;in&#178;</text>
+<text x="292" y="267.99999999999994" font-size="9" fill="#141413" font-weight="700">Weight</text>
+<text x="342" y="267.99999999999994" font-size="9" fill="#141413" font-weight="700">RF</text>
+<line x1="38" y1="272.99999999999994" x2="388" y2="272.99999999999994" stroke="#c9c6bf" stroke-width="1"/>
+<text x="38" y="287.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">1&#8221; Sch40 PVC</text>
+<text x="214" y="287.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">34,900</text>
+<text x="292" y="287.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">1.6 lb</text>
+<text x="342" y="287.99999999999994" font-size="8.5" fill="#4a4845" font-weight="400">clear</text>
+<text x="38" y="301.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">1-1/4&#8221; Sch40 PVC</text>
+<text x="214" y="301.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">77,900</text>
+<text x="292" y="301.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">2.0 lb</text>
+<text x="342" y="301.99999999999994" font-size="8.5" fill="#4a4845" font-weight="400">clear</text>
+<text x="38" y="315.99999999999994" font-size="9.5" fill="#141413" font-weight="700">1-1/2&#8221; furniture PVC</text>
+<text x="214" y="315.99999999999994" font-size="9.5" fill="#141413" font-weight="700">124,000</text>
+<text x="292" y="315.99999999999994" font-size="9.5" fill="#141413" font-weight="700">2.5 lb</text>
+<text x="342" y="315.99999999999994" font-size="8.5" fill="#141413" font-weight="700">clear</text>
+<text x="38" y="329.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">2&#8221; Sch40 PVC</text>
+<text x="214" y="329.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">266,300</text>
+<text x="292" y="329.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">3.3 lb</text>
+<text x="342" y="329.99999999999994" font-size="8.5" fill="#4a4845" font-weight="400">clear</text>
+<text x="38" y="343.99999999999994" font-size="9.5" fill="#141413" font-weight="700">1&#8221; OD 1/16&#8221; alu</text>
+<text x="214" y="343.99999999999994" font-size="9.5" fill="#141413" font-weight="700">203,100</text>
+<text x="292" y="343.99999999999994" font-size="9.5" fill="#141413" font-weight="700">1.1 lb</text>
+<text x="342" y="343.99999999999994" font-size="8" fill="#141413" font-weight="700">CONDUCTOR</text>
+<text x="38" y="357.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">1&#8221; OD 1/8&#8221; fibreglass</text>
+<text x="214" y="357.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">134,200</text>
+<text x="292" y="357.99999999999994" font-size="9.5" fill="#4a4845" font-weight="400">1.3 lb</text>
+<text x="342" y="357.99999999999994" font-size="8.5" fill="#4a4845" font-weight="400">clear</text>
+<text x="38" y="375.99999999999994" font-size="9.5" fill="#27536b" font-weight="700">1-1/2&#8221; is 3.55&#215; stiffer than 1&#8221; for 0.9 lb.</text>
+<text x="38" y="390.69999999999993" font-size="9" fill="#27536b" font-weight="400">GUY IT FIRST &#8212; one guy set beats any material upgrade, and weighs nothing.</text>
+<text x="30" y="419.8999999999999" font-size="12" font-weight="700" fill="#3f5f33">CHOKE RECIPE &#8212; K9YC 2018 Cookbook</text>
+<rect x="30" y="425.8999999999999" width="366" height="148" rx="3" fill="#3f5f33" fill-opacity="0.06" stroke="#3f5f33" stroke-width="1.3"/>
+<text x="38" y="440.8999999999999" font-size="10.5" fill="#141413" font-weight="700">2.4&#8221; (61 mm) Fair-Rite #31 toroid, p/n 2631803802</text>
+<text x="38" y="456.5999999999999" font-size="11" fill="#3f5f33" font-weight="700">13 turns RG400 &#8594; &#8805;5 k&#937; on 80 / 40 / 30 / 20 m</text>
+<text x="38" y="472.7999999999999" font-size="9" fill="#4a4845" font-weight="400">Single band: 160m 18t &#183; 80m 16t &#183; 40m 14t &#183; 30m 14t</text>
+<text x="38" y="486.9999999999999" font-size="9" fill="#4a4845" font-weight="400">20m 13t &#183; 15m 11t &#183; 10m 10t</text>
+<text x="38" y="501.1999999999999" font-size="9" fill="#4a4845" font-weight="400">#31 not #43 for HF. Toroid, not beads &#8212; impedance goes as turns&#178;.</text>
+<text x="38" y="515.3999999999999" font-size="9" fill="#4a4845" font-weight="400">Target 5 k&#937;, not 500 &#937;. Every doubling of Z = 6 dB less feedline noise.</text>
+<text x="38" y="529.5999999999999" font-size="9" fill="#3f5f33" font-weight="700">Feedpoint choke is mandatory on verticals &#8212; keeps coax from</text>
+<text x="38" y="543.8" font-size="9" fill="#3f5f33" font-weight="700">becoming radial #2. EFHW: choke where counterpoise ends (13 ft</text>
+<text x="38" y="558.0" font-size="9" fill="#a83a22" font-weight="700">40/20 m, 7 ft 15/10 m) &#8212; NEVER choke at box with NO wire.</text>
+<text x="30" y="587.2" font-size="12" font-weight="700" fill="#8a5e12">MOUNT REINFORCEMENT &#8212; ranked</text>
+<rect x="30" y="593.2" width="366" height="93" rx="3" fill="#8a5e12" fill-opacity="0.06" stroke="#8a5e12" stroke-width="1.3"/>
+<text x="38" y="608.2" font-size="9.5" fill="#141413" font-weight="700">1.&#160; Hardwood plug in the pipe end, stud THROUGH it &#8212; best</text>
+<text x="38" y="622.9000000000001" font-size="9.5" fill="#4a4845" font-weight="400">2.&#160; Aluminium sleeve epoxied into the top 6&#8221;</text>
+<text x="38" y="637.6000000000001" font-size="9.5" fill="#4a4845" font-weight="400">3.&#160; End cap + large fender washers or backing plates</text>
+<text x="38" y="652.3000000000002" font-size="9.5" fill="#4a4845" font-weight="400">4.&#160; Plate mount clamped AROUND the pipe, not bolted through it</text>
+<text x="38" y="670.0000000000002" font-size="9" fill="#8a5e12" font-weight="400">One bolt on one hole = 0.07 in&#178; of bearing. A plug spreads it over square inches.</text>
+<text x="420" y="60" font-size="12" font-weight="700" fill="#27536b">RADIALS &#8212; more and shorter beats fewer and longer</text>
+<rect x="420" y="66" width="366" height="152" rx="3" fill="#27536b" fill-opacity="0.06" stroke="#27536b" stroke-width="1.3"/>
+<text x="428" y="81" font-size="10.5" fill="#141413" font-weight="700">ELEVATED: 4 is plenty &#8212; within 0.2 dB of 64 on the ground.</text>
+<text x="428" y="96.7" font-size="9.5" fill="#4a4845" font-weight="400">1 radial costs 0.77 dB toward it, 3.34 dB off the back</text>
+<text x="428" y="111.4" font-size="9.5" fill="#4a4845" font-weight="400">(QEX 3/2009 T3). ON THE GROUND is the fallback case:</text>
+<text x="428" y="126.10000000000001" font-size="9.5" fill="#4a4845" font-weight="400">then 8-16 short radials, per QST 3/2010 T1.</text>
+<text x="428" y="140.8" font-size="9.5" fill="#a83a22" font-weight="700">33 ft radials are &#189;&#955; on 20 m &#8212; cut a 20 m set (17.4 ft flat).</text>
+<text x="428" y="155.5" font-size="9.5" fill="#4a4845" font-weight="400">Wire #20&#8211;#24 stranded insulated. Gauge barely matters; count does.</text>
+<text x="428" y="170.2" font-size="9.5" fill="#4a4845" font-weight="400">Separate winders, not one bundle &#8212; you will thank yourself.</text>
+<text x="428" y="187.89999999999998" font-size="9" fill="#a83a22" font-weight="700">Do NOT run a wire from the radial junction to a ground stake:</text>
+<text x="428" y="202.09999999999997" font-size="9" fill="#a83a22" font-weight="400">modelled 0.5 dB WORSE (NEC), and it increases current asymmetry.</text>
+<text x="420" y="231.29999999999995" font-size="12" font-weight="700" fill="#3f5f33">ELEVATED RADIAL TIP HEIGHT</text>
+<rect x="420" y="237.29999999999995" width="366" height="208" rx="3" fill="#3f5f33" fill-opacity="0.06" stroke="#3f5f33" stroke-width="1.3"/>
+<text x="428" y="252.29999999999995" font-size="9" fill="#141413" font-weight="700">Band</text>
+<text x="484" y="252.29999999999995" font-size="9" fill="#141413" font-weight="700">0.03&#955; min</text>
+<text x="568" y="252.29999999999995" font-size="9" fill="#141413" font-weight="700">0.05&#955; rec.</text>
+<text x="652" y="252.29999999999995" font-size="9" fill="#141413" font-weight="700">0.1&#955; best</text>
+<line x1="428" y1="257.29999999999995" x2="778" y2="257.29999999999995" stroke="#c9c6bf" stroke-width="1"/>
+<text x="428" y="272.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">160 m</text>
+<text x="484" y="272.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">16 ft</text>
+<text x="568" y="272.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">27 ft</text>
+<text x="652" y="272.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">53 ft</text>
+<text x="428" y="286.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">80 m</text>
+<text x="484" y="286.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">7.9</text>
+<text x="568" y="286.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">13</text>
+<text x="652" y="286.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">26</text>
+<text x="428" y="300.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">60 m</text>
+<text x="484" y="300.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">5.5</text>
+<text x="568" y="300.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">9.2</text>
+<text x="652" y="300.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">18</text>
+<text x="428" y="314.29999999999995" font-size="9.5" fill="#141413" font-weight="700">40 m</text>
+<text x="484" y="314.29999999999995" font-size="9.5" fill="#141413" font-weight="700">4.1</text>
+<text x="568" y="314.29999999999995" font-size="9.5" fill="#141413" font-weight="700">6.9</text>
+<text x="652" y="314.29999999999995" font-size="9.5" fill="#141413" font-weight="700">14</text>
+<text x="428" y="328.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">30 m</text>
+<text x="484" y="328.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">2.9</text>
+<text x="568" y="328.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">4.9</text>
+<text x="652" y="328.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">9.7</text>
+<text x="428" y="342.29999999999995" font-size="9.5" fill="#141413" font-weight="700">20 m</text>
+<text x="484" y="342.29999999999995" font-size="9.5" fill="#141413" font-weight="700">2.1</text>
+<text x="568" y="342.29999999999995" font-size="9.5" fill="#141413" font-weight="700">3.5</text>
+<text x="652" y="342.29999999999995" font-size="9.5" fill="#141413" font-weight="700">7.0</text>
+<text x="428" y="356.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">17 m</text>
+<text x="484" y="356.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">1.6</text>
+<text x="568" y="356.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">2.7</text>
+<text x="652" y="356.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">5.4</text>
+<text x="428" y="370.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">15 m</text>
+<text x="484" y="370.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">1.4</text>
+<text x="568" y="370.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">2.3</text>
+<text x="652" y="370.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">4.6</text>
+<text x="428" y="384.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">12 m</text>
+<text x="484" y="384.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">1.2</text>
+<text x="568" y="384.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">2.0</text>
+<text x="652" y="384.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">4.0</text>
+<text x="428" y="398.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">10 m</text>
+<text x="484" y="398.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">1.0</text>
+<text x="568" y="398.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">1.7</text>
+<text x="652" y="398.29999999999995" font-size="9.5" fill="#4a4845" font-weight="400">3.5</text>
+<text x="428" y="415.29999999999995" font-size="9" fill="#4a4845" font-weight="400">Tip height decouples you. Feedpoint height is worth ~0.5 dB.</text>
+<text x="428" y="429.49999999999994" font-size="9" fill="#4a4845" font-weight="400">Single radial? Use the 0.1&#955; column. Multiband? Size for the lowest band.</text>
+<text x="420" y="458.69999999999993" font-size="12" font-weight="700" fill="#8a5e12">LOADING COIL</text>
+<rect x="420" y="464.69999999999993" width="366" height="154" rx="3" fill="#8a5e12" fill-opacity="0.06" stroke="#8a5e12" stroke-width="1.3"/>
+<text x="428" y="479.69999999999993" font-size="10" fill="#141413" font-weight="700">R_coil = X_L / Q.   On 40 m the whip needs about +j400 &#937;:</text>
+<text x="428" y="494.8999999999999" font-size="10" fill="#141413" font-weight="700">Q = 100 &#8594; 4.0 &#937; of loss      Q = 300 &#8594; 1.3 &#937;</text>
+<text x="428" y="510.0999999999999" font-size="9.5" fill="#4a4845" font-weight="400">High Q = large diameter, air-wound, heavy gauge, spaced turns.</text>
+<text x="428" y="524.8" font-size="9.5" fill="#4a4845" font-weight="400">ARRL: 8.6 &#181;H = 16 turns of #14 on a 2&#8221; form, 2&#8221; long.</text>
+<text x="428" y="539.5" font-size="9.5" fill="#141413" font-weight="700">R_rad at ~19 ft (Sevick QST 3/1973, measured):</text>
+<text x="428" y="554.2" font-size="9.5" fill="#3f5f33" font-weight="700">base 7.5 &#937; &#183; midpoint 16.5 &#183; 3/4-point 22 &#183; TOP HAT 23.5 &#937;</text>
+<text x="428" y="571.9000000000001" font-size="9" fill="#a83a22" font-weight="700">Tripling Q buys 1.4 dB over perfect ground &#8212; but only 0.35 dB</text>
+<text x="428" y="586.1000000000001" font-size="9" fill="#a83a22" font-weight="400">over a poor one. Fix the ground before you buy the better coil.</text>
+<text x="428" y="602.3000000000002" font-size="9" fill="#8a5e12" font-weight="700">Above 20 m: collapse whip, or 12/10 m 5/8 &#955; (24.7/21.8 ft) + base coil.</text>
+<text x="420" y="631.5000000000002" font-size="12" font-weight="700" fill="#a83a22">CUT AND TRIM</text>
+<rect x="420" y="637.5000000000002" width="366" height="94" rx="3" fill="#a83a22" fill-opacity="0.06" stroke="#a83a22" stroke-width="1.3"/>
+<text x="428" y="652.5000000000002" font-size="10" fill="#141413" font-weight="700">Cut 2&#8211;3% LONG. Deploy at final geometry. Then fold to resonance.</text>
+<text x="428" y="667.7000000000003" font-size="9.5" fill="#4a4845" font-weight="400">Fold back parallel, 1&#8211;2 cm clear, secured so spacing cannot change.</text>
+<text x="428" y="682.4000000000003" font-size="9.5" fill="#4a4845" font-weight="400">Do NOT twist it around the wire. NEVER coil it &#8212; that is an inductor.</text>
+<text x="428" y="697.1000000000004" font-size="9.5" fill="#4a4845" font-weight="400">Tuned in the folded configuration only. Unfold it and the tuning goes.</text>
+<text x="428" y="714.8000000000004" font-size="9.5" fill="#141413" font-weight="700">Per inch off EVERY radial, 40 m:  1 radial &#8776; 9 kHz  &#183;  2 &#8776; 6  &#183;  4 &#8776; 3</text>
+<text x="30" y="744.5000000000005" font-size="12" font-weight="700" fill="#141413">PARTS &#8212; verified, including two that are commonly mis-listed</text>
+<rect x="30" y="750.5000000000005" width="756" height="113" rx="3" fill="#141413" fill-opacity="0.05" stroke="#141413" stroke-width="1.3"/>
+<text x="38" y="765.5000000000005" font-size="9" font-weight="700" fill="#141413">Part</text>
+<text x="336" y="765.5000000000005" font-size="9" font-weight="700" fill="#141413">Note</text>
+<line x1="38" y1="770.5000000000005" x2="778" y2="770.5000000000005" stroke="#c9c6bf" stroke-width="1"/>
+<text x="38" y="784.5000000000005" font-size="9.5" fill="#4a4845">Formufit 1-1/2&#8221; &#215; 5 ft furniture-grade PVC</text>
+<text x="336" y="784.5000000000005" font-size="9" fill="#4a4845">1.900&#8221; OD, 1.610&#8221; ID. UV-stabilised, no printed lettering.</text>
+<text x="38" y="798.5000000000005" font-size="9.5" fill="#4a4845">Everbilt 3/8&#8221; &#215; 3 ft FINE threaded rod</text>
+<text x="336" y="798.5000000000005" font-size="9" fill="#4a4845">24 TPI confirmed by derivation (3/8&#8221; UNF is 24 TPI). Home Depot blocks price checks.</text>
+<text x="38" y="812.5000000000005" font-size="9.5" fill="#3f5f33">Coil riser: Hustler MO-3 $54.99, or ER1B $29.99</text>
+<text x="336" y="812.5000000000005" font-size="9" fill="#3f5f33">MO-3 = 54&#8221; alu, 5.9 oz, non-folding (MO-1/MO-2 FOLD). ER1B = 12&#8221; stackable. Both 3/8&#8221;-24 male.</text>
+<text x="38" y="826.5000000000005" font-size="9.5" fill="#3f5f33">Fair-Rite #31 toroid, p/n 2631803802</text>
+<text x="336" y="826.5000000000005" font-size="9" fill="#3f5f33">The choke core. One is enough for 80 through 20 m.</text>
+<text x="38" y="840.5000000000005" font-size="9.5" fill="#a83a22">CamJam XT aluminium &#8212; ASIN B00KSKY0KS</text>
+<text x="336" y="840.5000000000005" font-size="9" fill="#a83a22">WLL 280 lb. NOT B082YS61HB: that is the plastic 4-pack with no rated WLL.</text>
+<text x="38" y="854.5000000000005" font-size="9.5" fill="#a83a22">SO-239 stud mount, 3/8&#8221;-24</text>
+<text x="336" y="854.5000000000005" font-size="9" fill="#a83a22">NOT B0785MC7VH: that ASIN is a Workman QRCS3 mirror mount, about $28.</text>
+<text x="30" y="878.5000000000005" font-size="12" font-weight="700" fill="#a83a22">WHERE TO SPEND YOUR NEXT OUNCE AND YOUR NEXT DOLLAR</text>
+<rect x="30" y="882.5000000000005" width="756" height="101" rx="3" fill="#a83a22" fill-opacity="0.05" stroke="#a83a22" stroke-width="1.3"/>
+<text x="38" y="896.5000000000005" font-size="9" font-weight="700" fill="#141413">Choice</text>
+<text x="360" y="896.5000000000005" font-size="9" font-weight="700" fill="#141413">dB</text>
+<text x="500" y="896.5000000000005" font-size="9" font-weight="700" fill="#141413">Ounces</text>
+<text x="590" y="896.5000000000005" font-size="9" font-weight="700" fill="#141413">Dollars</text>
+<text x="680" y="896.5000000000005" font-size="9" font-weight="700" fill="#141413">Minutes</text>
+<line x1="38" y1="901.5000000000005" x2="778" y2="901.5000000000005" stroke="#c9c6bf" stroke-width="1"/>
+<text x="38" y="914.5000000000005" font-size="9" fill="#141413" font-weight="700">GET THE RADIALS OFF THE GROUND</text>
+<text x="360" y="914.5000000000005" font-size="9" fill="#141413" font-weight="700">+5.19 dB</text>
+<text x="500" y="914.5000000000005" font-size="9" fill="#141413" font-weight="700">0</text>
+<text x="590" y="914.5000000000005" font-size="9" fill="#141413" font-weight="700">0</text>
+<text x="680" y="914.5000000000005" font-size="9" fill="#141413" font-weight="700">2 min</text>
+<text x="38" y="927.5000000000005" font-size="9" fill="#141413" font-weight="700">&#8230;or only the tips (base on the ground), INSTEAD</text>
+<text x="360" y="927.5000000000005" font-size="9" fill="#141413" font-weight="700">+4.7 dB</text>
+<text x="500" y="927.5000000000005" font-size="9" fill="#141413" font-weight="700">0</text>
+<text x="590" y="927.5000000000005" font-size="9" fill="#141413" font-weight="700">0</text>
+<text x="680" y="927.5000000000005" font-size="9" fill="#141413" font-weight="700">2 min</text>
+<text x="38" y="940.5000000000005" font-size="9" fill="#141413" font-weight="700">1 &#8594; 4 ELEVATED radials (NEC, by direction)</text>
+<text x="360" y="940.5000000000005" font-size="9" fill="#141413" font-weight="700">+0.77 to +3.34 dB</text>
+<text x="500" y="940.5000000000005" font-size="9" fill="#141413" font-weight="700">+2 oz</text>
+<text x="590" y="940.5000000000005" font-size="9" fill="#141413" font-weight="700">wire</text>
+<text x="680" y="940.5000000000005" font-size="9" fill="#141413" font-weight="700">3 min</text>
+<text x="38" y="953.5000000000005" font-size="9" fill="#4a4845" font-weight="400">Feedpoint choke</text>
+<text x="360" y="953.5000000000005" font-size="9" fill="#4a4845" font-weight="400">+0.25&#8211;0.5 TX, more on RX</text>
+<text x="500" y="953.5000000000005" font-size="9" fill="#4a4845" font-weight="400">4&#8211;8 oz</text>
+<text x="590" y="953.5000000000005" font-size="9" fill="#4a4845" font-weight="400">$15&#8211;30</text>
+<text x="680" y="953.5000000000005" font-size="9" fill="#4a4845" font-weight="400">1 min</text>
+<text x="38" y="966.5000000000005" font-size="9" fill="#4a4845" font-weight="400">Coil Q 100 &#8594; 300 over PERFECT / GOOD / POOR ground</text>
+<text x="360" y="966.5000000000005" font-size="9" fill="#4a4845" font-weight="400">+1.4 / +0.63 / +0.35 dB</text>
+<text x="500" y="966.5000000000005" font-size="9" fill="#4a4845" font-weight="400">&#8212;</text>
+<text x="590" y="966.5000000000005" font-size="9" fill="#4a4845" font-weight="400">$$</text>
+<text x="680" y="966.5000000000005" font-size="9" fill="#4a4845" font-weight="400">0</text>
+<text x="38" y="979.5000000000005" font-size="9" fill="#4a4845" font-weight="400">Aluminium coil riser instead of steel all-thread</text>
+<text x="360" y="979.5000000000005" font-size="9" fill="#4a4845" font-weight="400">+0.1 to +0.65 dB</text>
+<text x="500" y="979.5000000000005" font-size="9" fill="#4a4845" font-weight="400">&#8722;10.5 oz</text>
+<text x="590" y="979.5000000000005" font-size="9" fill="#4a4845" font-weight="400">$55</text>
+<text x="680" y="979.5000000000005" font-size="9" fill="#4a4845" font-weight="400">0</text>
+<text x="30" y="1000.5000000000005" font-size="9" font-weight="700" fill="#a83a22">The cheapest, lightest and fastest interventions are also the biggest &#8212; and all three are in the ground system.</text>
+<line x1="30" y1="1010" x2="786" y2="1010" stroke="#141413" stroke-width="1.5"/>
+<text x="30" y="1026" font-size="10" font-weight="700" fill="#a83a22">The shorter your antenna, the more the ground system IS the antenna &#8212; which is a statement about CONFIG B.</text>
+<text x="30" y="1040" font-size="8.5" fill="#7d7a75">CONFIG A (20/15/10 m, whip at &#955;/4, no coil): R_rad 36.6 &#937;, 10 &#937; ground loss costs 1.05 dB. CONFIG B (40/80 m, loaded): R_rad 5.8 &#937;, the same 10 &#937; costs 4.35 dB.</text>
+<text x="786" y="1040" font-size="8.5" fill="#7d7a75" text-anchor="end">Field card is the companion sheet</text>
+</g></svg>

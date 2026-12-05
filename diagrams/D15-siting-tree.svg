@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 940" width="1400" height="940">
+<rect width="1400" height="940" fill="#fbfaf7"/>
+<g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">Before you set up: what does this site actually allow?</text>
+<text x="60" y="86" font-size="17" fill="#55534e">Rules vary per park unit, not per agency &#8212; Zion and Great Smoky Mountains give opposite answers. Check the specific park.</text>
+<rect x="465" y="140" width="470" height="104" rx="6" fill="#2f5d78" fill-opacity="0.12" stroke="#2f5d78" stroke-width="2.5"/>
+<text x="481" y="168" font-size="18" font-weight="700" fill="#2f5d78">Does the site have usable trees?</text>
+<text x="481" y="192" font-size="14" fill="#55534e">Height you do not have to carry is the</text>
+<text x="481" y="212" font-size="14" fill="#55534e">cheapest gain available to you.</text>
+<line x1="700" y1="244" x2="700" y2="286" stroke="#8a8781" stroke-width="2"/>
+<line x1="280" y1="286" x2="280" y2="330" stroke="#4a6b3c" stroke-width="2"/>
+<path d="M275,321 L280,330 L285,321" fill="none" stroke="#4a6b3c" stroke-width="2"/>
+<rect x="70" y="330" width="420" height="132" rx="6" fill="#4a6b3c" fill-opacity="0.12" stroke="#4a6b3c" stroke-width="2.5"/>
+<text x="86" y="358" font-size="17" font-weight="700" fill="#4a6b3c">Yes &#8212; attaching permitted</text>
+<text x="86" y="382" font-size="14" fill="#55534e">On 40 m, put a wire up: signals arrive at</text>
+<text x="86" y="402" font-size="14" fill="#55534e">45&#8211;90&#176;, a wire&#8217;s best and a vertical&#8217;s null.</text>
+<text x="86" y="422" font-size="14" fill="#55534e">On 20 m a wire still wins broadside above ~12&#176;;</text>
+<text x="86" y="442" font-size="14" fill="#55534e">the vertical buys all-round and low-angle reach.</text>
+<line x1="700" y1="286" x2="700" y2="330" stroke="#9a6b1e" stroke-width="2"/>
+<path d="M695,321 L700,330 L705,321" fill="none" stroke="#9a6b1e" stroke-width="2"/>
+<rect x="510" y="330" width="380" height="132" rx="6" fill="#9a6b1e" fill-opacity="0.12" stroke="#9a6b1e" stroke-width="2.5"/>
+<text x="526" y="358" font-size="17" font-weight="700" fill="#9a6b1e">Yes &#8212; attaching prohibited</text>
+<text x="526" y="382" font-size="14" fill="#55534e">Common in state parks. Zion bans it and</text>
+<text x="526" y="402" font-size="14" fill="#55534e">names guy lines; Rock Creek bans staking</text>
+<text x="526" y="422" font-size="14" fill="#55534e">too. Free-standing mast, or a vertical.</text>
+<line x1="1120" y1="286" x2="1120" y2="330" stroke="#b0442a" stroke-width="2"/>
+<path d="M1115,321 L1120,330 L1125,321" fill="none" stroke="#b0442a" stroke-width="2"/>
+<rect x="910" y="330" width="420" height="132" rx="6" fill="#b0442a" fill-opacity="0.12" stroke="#b0442a" stroke-width="2.5"/>
+<text x="926" y="358" font-size="17" font-weight="700" fill="#b0442a">No usable trees</text>
+<text x="926" y="382" font-size="14" fill="#55534e">Prairie, beach, alpine, parking lot.</text>
+<text x="926" y="402" font-size="14" fill="#55534e">This is where a vertical stops being a</text>
+<text x="926" y="422" font-size="14" fill="#55534e">compromise and starts being the answer.</text>
+<line x1="280" y1="286" x2="1120" y2="286" stroke="#8a8781" stroke-width="2"/>
+<rect x="90" y="530" width="600" height="132" rx="6" fill="#2f5d78" fill-opacity="0.12" stroke="#2f5d78" stroke-width="2.5"/>
+<text x="106" y="558" font-size="17" font-weight="700" fill="#2f5d78">Vehicle with you?</text>
+<text x="106" y="582" font-size="14" fill="#55534e">Drive-on mount, hitch mount, or a picnic-table clamp.</text>
+<text x="106" y="602" font-size="14" fill="#55534e">The car is a mast support you already carried in, and a</text>
+<text x="106" y="622" font-size="14" fill="#55534e">drive-on mount doubles as the ground connection if you</text>
+<text x="106" y="642" font-size="14" fill="#55534e">bond it deliberately.</text>
+<rect x="740" y="530" width="560" height="132" rx="6" fill="#2f5d78" fill-opacity="0.12" stroke="#2f5d78" stroke-width="2.5"/>
+<text x="756" y="558" font-size="17" font-weight="700" fill="#2f5d78">On foot?</text>
+<text x="756" y="582" font-size="14" fill="#55534e">Telescoping fibreglass mast, or a vertical on a short</text>
+<text x="756" y="602" font-size="14" fill="#55534e">riser with radials. Budget the weight: three more radials</text>
+<text x="756" y="622" font-size="14" fill="#55534e">cost about 2 oz and buy 0.8&#8211;3.3 dB; a stiffer mast costs</text>
+<text x="756" y="642" font-size="14" fill="#55534e">a pound and buys nothing electrical.</text>
+<line x1="700" y1="462" x2="700" y2="506" stroke="#8a8781" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="1120" y1="462" x2="1120" y2="506" stroke="#8a8781" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="700" y1="506" x2="1120" y2="506" stroke="#8a8781" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="390" y1="506" x2="390" y2="530" stroke="#8a8781" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M385,521 L390,530 L395,521" fill="none" stroke="#8a8781" stroke-width="2"/>
+<line x1="1020" y1="506" x2="1020" y2="530" stroke="#8a8781" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M1015,521 L1020,530 L1025,521" fill="none" stroke="#8a8781" stroke-width="2"/>
+<rect x="90" y="712" width="1210" height="140" rx="6" fill="#b0442a" fill-opacity="0.07" stroke="#b0442a" stroke-width="2"/>
+<text x="112" y="742" font-size="18" font-weight="700" fill="#b0442a">Three rules that are easy to miss</text>
+<text x="112" y="772" font-size="15" fill="#55534e">&#8226;&#160;&#160;POTA itself has no antenna, tree, stake or footprint rule at all &#8212; it defers entirely to the land manager.</text>
+<text x="112" y="798" font-size="15" fill="#55534e">&#8226;&#160;&#160;Ground stakes are frequently banned separately from tree attachment. Being allowed to hang a wire does not mean you may drive a peg.</text>
+<text x="112" y="824" font-size="15" fill="#55534e">&#8226;&#160;&#160;36 CFR 2.1(a)(3) prohibits throwing objects down hillsides, which reaches arborist throw weights on summits.</text>
+<text x="60" y="924" font-size="13" fill="#8a8781">Sourced to the POTA rules, 36 CFR, and the Superintendent&#8217;s Compendium mechanism. Always check the specific unit &#8212; the same agency gives opposite answers.</text>
+</g></svg>

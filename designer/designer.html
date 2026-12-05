@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portable HF Antenna — Interactive Designer</title>
+<!--CSS-->
+</head>
+<body>
+<div id="wrap">
+
+<div id="head">
+  <p style="margin:0 0 1em;padding:.75em 1em;border:2px solid #b0442a;border-radius:6px;
+            background:#fdf3f0;color:#5c1d0e;font:15px/1.5 system-ui,sans-serif">
+    <strong>This page's JavaScript has not run, so every control below is empty.</strong><br>
+    Open <code>build/antenna-designer.html</code> instead &mdash; that is the single
+    self-contained file, and it needs no server and no network.<br>
+    Rebuild it with <code>python build_designer.py</code>.
+  </p></div>
+
+<form id="controls" class="controls" autocomplete="off" onsubmit="return false">
+  <div class="ctlgrid">
+
+    <fieldset><legend>Radiator, band &amp; soil</legend>
+      <div class="field"><label for="c-radiator">Radiator</label><select id="c-radiator"></select></div>
+      <div class="field"><label for="c-band">Band</label><select id="c-band"></select></div>
+      <div class="field" id="f-subband"><label for="c-subband">Sweep frequency</label><select id="c-subband"></select></div>
+      <div class="field"><label for="c-soil">Soil</label><select id="c-soil"></select>
+        <p class="soilhint" id="soil-hint">In rev-4 NEC-2 sweep mode, soil directly moves horizon gain and the S-meter needle. Outside the sweep (on-ground radials), N6LF's measurements are not rescaled across soils.</p></div>
+      <div class="field"><label for="c-power">Power</label><select id="c-power"></select></div>
+    </fieldset>
+
+    <fieldset id="fs-whip"><legend>Whip &amp; loading</legend>
+      <div class="field range" id="f-trim"><label for="c-trim">Whip trim off resonance <span id="r-trim" class="ro"></span></label>
+        <input type="range" id="c-trim" min="-5" max="5" step="0.5"></div>
+      <div class="field range" id="f-whip"><label for="c-whip">Whip length <span id="r-whip" class="ro"></span></label>
+        <input type="range" id="c-whip" min="4" max="25" step="0.1">
+        <div id="whip-marks" class="marks"></div></div>
+      <div class="field"><label for="c-loading">Loading <span id="loading-why" class="why"></span></label>
+        <select id="c-loading"></select></div>
+      <div class="field"><label for="c-coil">Loading coil</label><select id="c-coil"></select></div>
+      <div class="field"><label for="c-coilq">Coil Q</label><select id="c-coilq"></select></div>
+      <div id="f-custom" class="custom" hidden>
+        <div class="field"><label for="c-lmin">Your coil: lowest inductance, µH</label>
+          <input type="number" id="c-lmin" step="any" inputmode="decimal"></div>
+        <div class="field"><label for="c-lmax">Your coil: highest inductance, µH</label>
+          <input type="number" id="c-lmax" step="any" inputmode="decimal"></div>
+        <div class="field"><label for="c-cq">Your coil: unloaded Q at the band</label>
+          <input type="number" id="c-cq" step="any" inputmode="decimal"></div>
+        <p class="soilhint">Every figure computed from these entries is marked ✎ (your entry).</p>
+      </div>
+    </fieldset>
+
+    <fieldset id="fs-ground"><legend>Ground system</legend>
+      <div class="field"><label for="c-placement">Placement</label><select id="c-placement"></select></div>
+      <div class="field"><label for="c-radials">Radials</label><select id="c-radials"></select></div>
+      <div class="field" id="f-layout"><label for="c-layout">Radial layout</label><select id="c-layout"></select></div>
+      <div class="field"><label for="c-radiallen">Radial length</label><select id="c-radiallen"></select></div>
+      <div class="field range"><label for="c-height">Radial height at the BASE <span id="r-height" class="ro"></span></label>
+        <input type="range" id="c-height" min="0" max="144" step="1">
+        <div id="height-marks" class="marks"></div></div>
+      <div class="field check"><label><input type="checkbox" id="c-slope"> Slope the radials (set the tip height separately)</label></div>
+      <div class="field range"><label for="c-tip">Radial height at the TIP <span id="r-tip" class="ro"></span></label>
+        <input type="range" id="c-tip" min="0" max="144" step="1"></div>
+      <div class="field" id="f-rg"><label for="c-rg">Reference ground loss (out-of-sweep fallback)</label>
+        <select id="c-rg"></select></div>
+    </fieldset>
+
+    <fieldset id="fs-efhw" hidden><legend>EFHW geometry &amp; return</legend>
+      <div class="field"><label for="c-efhw-geom">Wire geometry</label><select id="c-efhw-geom"></select></div>
+      <div class="field"><label for="c-efhw-ret">Return path</label><select id="c-efhw-ret"></select></div>
+      <div class="field"><label for="c-efhw-var">Counterpoise &amp; choke</label><select id="c-efhw-var"></select></div>
+      <div class="field"><label for="c-efhw-coax">Coax length (modelled)</label><select id="c-efhw-coax"></select></div>
+      <div class="field"><label for="c-efhw-ratio">Unun transformer ratio</label><select id="c-efhw-ratio"></select></div>
+      <div class="field range"><label for="c-efhw-xfmr">Transformer loss (assumed) <span id="r-efhw-xfmr" class="ro"></span></label>
+        <input type="range" id="c-efhw-xfmr" min="0" max="1.5" step="0.1"></div>
+    </fieldset>
+
+    <fieldset><legend>Feedline &amp; display</legend>
+      <div class="field"><label for="c-cable">Cable</label><select id="c-cable"></select></div>
+      <div class="field range" id="f-feed"><label for="c-feed">Length <span id="r-feed" class="ro"></span></label>
+        <input type="range" id="c-feed" min="5" max="100" step="1"></div>
+      <div class="field check" id="f-choke"><label><input type="checkbox" id="c-choke"> Feedpoint choke fitted</label></div>
+      <div class="field check"><label><input type="checkbox" id="c-smith"> Show the Smith chart</label></div>
+    </fieldset>
+
+    <fieldset class="acts"><legend>Compare</legend>
+      <div class="btnrow">
+        <button type="button" id="b-pin" class="primary">Pin this</button>
+        <button type="button" id="b-unpin" hidden>Clear pin</button>
+        <button type="button" id="b-reset">Reset</button>
+      </div>
+      <p class="hint">Pin any configuration — then switch bands, soils, ground systems, or radiators (λ/4 vs 5/8 λ vs EFHW) to read the Δ column on one absolute dBi scale.</p>
+    </fieldset>
+
+  </div>
+</form>
+
+<div id="summary" class="sr-only" aria-live="polite"></div>
+<div id="out"></div>
+
+<footer>
+  <p data-prose="1" data-cited="docs/project-mandate.md; tools/export_designer_data.py; tools/pack_sweep_data.py; N6LF QEX 2009–2012">
+  Generated offline from <code>tools/export_designer_data.py</code> and <code>tools/pack_sweep_data.py</code>.
+  Elevated λ/4 verticals (1–12 ft feed, 1–4 radials, poor–good soil), 5/8 λ verticals (12/10/6 m, 0.25 ft fine grid),
+  and EFHW setups across all 10 bands are driven directly by this project's rev-4 PyNEC / NEC-2 Sommerfeld-Norton
+  sweeps on one absolute DX horizon-gain scale (0 dBi = S9 at 100 W). Every radiator is marked MODELLED (unvalidated)
+  until measured feed sweeps are recorded on owner hardware. NEC-2 is hard-blocked for radials lying on the ground
+  (~21 Ω mean error); on-ground radials and selections outside the sweep span fall back to N6LF's published
+  measurements, marked as a separate scale not comparable across the boundary.</p>
+</footer>
+
+</div>
+<!--DATA-->
+<!--SWEEP-->
+<!--LOOKUP-->
+<!--MODEL-->
+<!--SWEEP_ENGINE-->
+<!--VIEW-->
+<!--APP-->
+</body>
+</html>

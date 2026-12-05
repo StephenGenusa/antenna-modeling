@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1150" width="1400" height="1150">
+<rect width="1400" height="1150" fill="#fbfaf7"/><g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="700" y="58" font-size="30" font-weight="700" fill="#1c1c1a" text-anchor="middle">What a decibel actually looks like</text>
+<text x="700" y="92" font-size="17" fill="#55534e" text-anchor="middle">One S-unit = 6 dB (IARU Region 1 Rec. R.1). Every tick and needle below is computed from that.</text>
+<path d="M 366.6 407.5 A 385 385 0 0 1 1033.4 407.5 L 932.1 466.0 A 268 268 0 0 0 467.9 466.0 Z" fill="#f4f1ea" stroke="#d5d2cb" stroke-width="2"/>
+<line x1="467.9" y1="466.0" x2="366.6" y2="407.5" stroke="#1c1c1a" stroke-width="3"/>
+<text x="337.1" y="398.5" font-size="26" font-weight="700" fill="#1c1c1a" text-anchor="middle">1</text>
+<line x1="492.6" y1="430.3" x2="402.1" y2="356.1" stroke="#8a8781" stroke-width="1.6"/>
+<line x1="522.8" y1="399.0" x2="445.4" y2="311.2" stroke="#1c1c1a" stroke-width="3"/>
+<text x="422.9" y="293.7" font-size="26" font-weight="700" fill="#1c1c1a" text-anchor="middle">3</text>
+<line x1="557.6" y1="373.0" x2="495.4" y2="273.9" stroke="#8a8781" stroke-width="1.6"/>
+<line x1="596.1" y1="352.9" x2="550.8" y2="245.1" stroke="#1c1c1a" stroke-width="3"/>
+<text x="537.6" y="221.7" font-size="26" font-weight="700" fill="#1c1c1a" text-anchor="middle">5</text>
+<line x1="637.4" y1="339.4" x2="610.1" y2="225.6" stroke="#8a8781" stroke-width="1.6"/>
+<line x1="680.4" y1="332.7" x2="671.8" y2="216.0" stroke="#1c1c1a" stroke-width="3"/>
+<text x="669.3" y="190.1" font-size="26" font-weight="700" fill="#1c1c1a" text-anchor="middle">7</text>
+<line x1="723.8" y1="333.1" x2="734.2" y2="216.5" stroke="#8a8781" stroke-width="1.6"/>
+<line x1="766.6" y1="340.4" x2="795.7" y2="227.1" stroke="#1c1c1a" stroke-width="3"/>
+<text x="804.2" y="202.2" font-size="26" font-weight="700" fill="#1c1c1a" text-anchor="middle">9</text>
+<line x1="816.6" y1="358.7" x2="867.6" y2="253.4" stroke="#b0442a" stroke-width="3"/>
+<text x="882.4" y="230.8" font-size="22" font-weight="700" fill="#b0442a" text-anchor="middle">+10</text>
+<line x1="862.0" y1="386.5" x2="932.8" y2="293.3" stroke="#b0442a" stroke-width="3"/>
+<text x="953.3" y="274.3" font-size="22" font-weight="700" fill="#b0442a" text-anchor="middle">+20</text>
+<line x1="901.0" y1="422.8" x2="988.8" y2="345.4" stroke="#b0442a" stroke-width="3"/>
+<text x="1014.3" y="330.9" font-size="22" font-weight="700" fill="#b0442a" text-anchor="middle">+30</text>
+<line x1="932.1" y1="466.0" x2="1033.4" y2="407.5" stroke="#b0442a" stroke-width="3"/>
+<text x="1062.9" y="398.5" font-size="22" font-weight="700" fill="#b0442a" text-anchor="middle">+40</text>
+<text x="977.5" y="234.4" font-size="19" font-weight="700" fill="#b0442a" text-anchor="middle">dB over S9</text>
+<line x1="700" y1="600" x2="505.0" y2="289.1" stroke="#8a8781" stroke-width="5" stroke-linecap="round" opacity="0.95"/>
+<line x1="700" y1="600" x2="520.3" y2="280.0" stroke="#2f5d78" stroke-width="5" stroke-linecap="round" opacity="0.95"/>
+<line x1="700" y1="600" x2="550.5" y2="264.8" stroke="#4a6b3c" stroke-width="5" stroke-linecap="round" opacity="0.95"/>
+<circle cx="700" cy="600" r="16" fill="#1c1c1a"/>
+<line x1="370" y1="667" x2="408" y2="667" stroke="#8a8781" stroke-width="5" stroke-linecap="round"/>
+<text x="420" y="672" font-size="19" fill="#55534e" font-weight="400">S4</text>
+<line x1="370" y1="697" x2="408" y2="697" stroke="#2f5d78" stroke-width="5" stroke-linecap="round"/>
+<text x="420" y="702" font-size="19" fill="#1c1c1a" font-weight="700">S4 + 1.8 dB</text>
+<line x1="370" y1="727" x2="408" y2="727" stroke="#4a6b3c" stroke-width="5" stroke-linecap="round"/>
+<text x="420" y="732" font-size="19" fill="#1c1c1a" font-weight="700">S4 + 5.2 dB</text>
+<text x="660" y="702" font-size="18" fill="#2f5d78">radials off the ground, worst case &#8212; barely a third of an S-unit</text>
+<text x="660" y="732" font-size="18" fill="#4a6b3c" font-weight="700">radials off the ground, best case &#8212; still under ONE S-unit</text>
+<line x1="150" y1="812" x2="1250" y2="812" stroke="#1c1c1a" stroke-width="2.5"/>
+<line x1="150.0" y1="812" x2="150.0" y2="828" stroke="#1c1c1a" stroke-width="2.5"/>
+<text x="150.0" y="852" font-size="17" fill="#55534e" text-anchor="middle">0</text>
+<text x="150.0" y="876" font-size="17" font-weight="700" fill="#b0442a" text-anchor="middle">0 S-units</text>
+<line x1="241.7" y1="812" x2="241.7" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="241.7" y="852" font-size="17" fill="#55534e" text-anchor="middle">1</text>
+<line x1="333.3" y1="812" x2="333.3" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="333.3" y="852" font-size="17" fill="#55534e" text-anchor="middle">2</text>
+<line x1="425.0" y1="812" x2="425.0" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="425.0" y="852" font-size="17" fill="#55534e" text-anchor="middle">3</text>
+<line x1="516.7" y1="812" x2="516.7" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="516.7" y="852" font-size="17" fill="#55534e" text-anchor="middle">4</text>
+<line x1="608.3" y1="812" x2="608.3" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="608.3" y="852" font-size="17" fill="#55534e" text-anchor="middle">5</text>
+<line x1="700.0" y1="812" x2="700.0" y2="828" stroke="#1c1c1a" stroke-width="2.5"/>
+<text x="700.0" y="852" font-size="17" fill="#55534e" text-anchor="middle">6</text>
+<text x="700.0" y="876" font-size="17" font-weight="700" fill="#b0442a" text-anchor="middle">1 S-unit</text>
+<line x1="791.7" y1="812" x2="791.7" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="791.7" y="852" font-size="17" fill="#55534e" text-anchor="middle">7</text>
+<line x1="883.3" y1="812" x2="883.3" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="883.3" y="852" font-size="17" fill="#55534e" text-anchor="middle">8</text>
+<line x1="975.0" y1="812" x2="975.0" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="975.0" y="852" font-size="17" fill="#55534e" text-anchor="middle">9</text>
+<line x1="1066.7" y1="812" x2="1066.7" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="1066.7" y="852" font-size="17" fill="#55534e" text-anchor="middle">10</text>
+<line x1="1158.3" y1="812" x2="1158.3" y2="821" stroke="#8a8781" stroke-width="1.4"/>
+<text x="1158.3" y="852" font-size="17" fill="#55534e" text-anchor="middle">11</text>
+<line x1="1250.0" y1="812" x2="1250.0" y2="828" stroke="#1c1c1a" stroke-width="2.5"/>
+<text x="1250.0" y="852" font-size="17" fill="#55534e" text-anchor="middle">12</text>
+<text x="1250.0" y="876" font-size="17" font-weight="700" fill="#b0442a" text-anchor="middle">2 S-units</text>
+<text x="150" y="794" font-size="17" font-weight="700" fill="#1c1c1a">dB</text>
+<line x1="626.7" y1="802" x2="626.7" y2="912" stroke="#4a6b3c" stroke-width="1.6" stroke-dasharray="3,4" opacity="0.75"/>
+<circle cx="626.7" cy="812" r="5.5" fill="#4a6b3c"/>
+<text x="636.7" y="918" font-size="16.5" fill="#4a6b3c" font-weight="700">radials off the ground (best case)</text>
+<line x1="456.2" y1="802" x2="456.2" y2="938" stroke="#4a6b3c" stroke-width="1.6" stroke-dasharray="3,4" opacity="0.75"/>
+<circle cx="456.2" cy="812" r="5.5" fill="#4a6b3c"/>
+<text x="466.2" y="944" font-size="16.5" fill="#4a6b3c" font-weight="700">1 &#8594; 4 elevated radials (worst direction)</text>
+<line x1="388.3" y1="802" x2="388.3" y2="964" stroke="#2f5d78" stroke-width="1.6" stroke-dasharray="3,4" opacity="0.75"/>
+<circle cx="388.3" cy="812" r="5.5" fill="#2f5d78"/>
+<text x="398.3" y="970" font-size="16.5" fill="#2f5d78" font-weight="700">0 &#8594; 64 radials, full-size &#955;/4</text>
+<line x1="260.0" y1="802" x2="260.0" y2="990" stroke="#9a6b1e" stroke-width="1.6" stroke-dasharray="3,4" opacity="0.75"/>
+<circle cx="260.0" cy="812" r="5.5" fill="#9a6b1e"/>
+<text x="270.0" y="996" font-size="16.5" fill="#9a6b1e" font-weight="700">50 ft RG-58 on 10 m</text>
+<line x1="246.2" y1="802" x2="246.2" y2="1016" stroke="#2f5d78" stroke-width="1.6" stroke-dasharray="3,4" opacity="0.75"/>
+<circle cx="246.2" cy="812" r="5.5" fill="#2f5d78"/>
+<text x="256.2" y="1022" font-size="16.5" fill="#2f5d78" font-weight="700">10 &#937; of ground loss on a &#955;/4 whip</text>
+<line x1="209.6" y1="802" x2="209.6" y2="1042" stroke="#8a8781" stroke-width="1.6" stroke-dasharray="3,4" opacity="0.75"/>
+<circle cx="209.6" cy="812" r="5.5" fill="#8a8781"/>
+<text x="219.6" y="1048" font-size="16.5" fill="#8a8781" font-weight="700">45&#176; gullwing radials vs flat</text>
+<text x="700" y="1116" font-size="16.5" fill="#1c1c1a" text-anchor="middle" font-weight="700">No SINGLE move here reaches a full S-unit — but they stack.</text>
+<text x="700" y="1137" font-size="16" fill="#b0442a" text-anchor="middle">Careless vs considered deployment stacks to at most ~6.6 dB — a power ratio of about 4.6. A considered 5 W station performs like a careless 23 W one.</text>
+</g></svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 950" width="1400" height="950">
+<rect width="1400" height="950" fill="#fbfaf7"/>
+<g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">How high does an elevated radial have to be?</text>
+<text x="60" y="86" font-size="17" fill="#55534e">Tip height is the number that decouples you from ground. Feedpoint height is a loss refinement worth about half a dB.</text>
+<polygon points="250,198.0 905.9,198.0 751.1,252.4 673.2,306.9 609.7,361.3 533.5,415.8 460.1,470.2 406.1,524.7 371.5,579.1 336.2,633.6 306.6,688.0 250,688.0" fill="#9a6b1e" fill-opacity="0.16"/>
+<polygon points="905.9,198.0 751.1,252.4 673.2,306.9 609.7,361.3 533.5,415.8 460.1,470.2 406.1,524.7 371.5,579.1 336.2,633.6 306.6,688.0 418.6,688.0 448.2,633.6 483.4,579.1 518.1,524.7 572.0,470.2 645.5,415.8 721.6,361.3 785.2,306.9 863.0,252.4 1017.9,198.0" fill="#9a6b1e" fill-opacity="0.09"/>
+<polygon points="1017.9,198.0 863.0,252.4 785.2,306.9 721.6,361.3 645.5,415.8 572.0,470.2 518.1,524.7 483.4,579.1 448.2,633.6 418.6,688.0 570.5,688.0 600.1,633.6 635.3,579.1 670.0,524.7 723.9,470.2 797.4,415.8 873.5,361.3 937.1,306.9 1015.0,252.4 1169.8,198.0" fill="#4a6b3c" fill-opacity="0.1"/>
+<polygon points="1230,198.0 1169.8,198.0 1015.0,252.4 937.1,306.9 873.5,361.3 797.4,415.8 723.9,470.2 670.0,524.7 635.3,579.1 600.1,633.6 570.5,688.0 1230,688.0" fill="#4a6b3c" fill-opacity="0.20"/>
+<line x1="298.9" y1="170" x2="298.9" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="298.9" y="726" font-size="15" fill="#8a8781" text-anchor="middle">1 ft</text>
+<line x1="450.8" y1="170" x2="450.8" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="450.8" y="726" font-size="15" fill="#8a8781" text-anchor="middle">2</text>
+<line x1="539.7" y1="170" x2="539.7" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="539.7" y="726" font-size="15" fill="#8a8781" text-anchor="middle">3</text>
+<line x1="651.6" y1="170" x2="651.6" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="651.6" y="726" font-size="15" fill="#8a8781" text-anchor="middle">5</text>
+<line x1="803.5" y1="170" x2="803.5" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="803.5" y="726" font-size="15" fill="#8a8781" text-anchor="middle">10</text>
+<line x1="955.4" y1="170" x2="955.4" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="955.4" y="726" font-size="15" fill="#8a8781" text-anchor="middle">20</text>
+<line x1="1044.3" y1="170" x2="1044.3" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="1044.3" y="726" font-size="15" fill="#8a8781" text-anchor="middle">30</text>
+<line x1="1156.3" y1="170" x2="1156.3" y2="700" stroke="#d5d2cb" stroke-width="1"/>
+<text x="1156.3" y="726" font-size="15" fill="#8a8781" text-anchor="middle">50</text>
+<text x="740" y="754" font-size="16" fill="#55534e" text-anchor="middle">radial tip height above ground (log scale)</text>
+<path d="M905.9,198.0 L751.1,252.4 L673.2,306.9 L609.7,361.3 L533.5,415.8 L460.1,470.2 L406.1,524.7 L371.5,579.1 L336.2,633.6 L306.6,688.0" fill="none" stroke="#9a6b1e" stroke-width="1.75"/>
+<path d="M1017.9,198.0 L863.0,252.4 L785.2,306.9 L721.6,361.3 L645.5,415.8 L572.0,470.2 L518.1,524.7 L483.4,579.1 L448.2,633.6 L418.6,688.0" fill="none" stroke="#b0442a" stroke-width="3.5"/>
+<path d="M1169.8,198.0 L1015.0,252.4 L937.1,306.9 L873.5,361.3 L797.4,415.8 L723.9,470.2 L670.0,524.7 L635.3,579.1 L600.1,633.6 L570.5,688.0" fill="none" stroke="#2f5d78" stroke-width="2.5"/>
+<text x="226" y="204.0" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">160 m</text>
+<circle cx="905.9" cy="198.0" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="1017.9" cy="198.0" r="7" fill="#b0442a"/>
+<circle cx="1169.8" cy="198.0" r="6" fill="#2f5d78"/>
+<text x="1017.9" y="185.0" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">27</text>
+<text x="1169.8" y="185.0" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">53</text>
+<text x="905.9" y="220.0" font-size="13" fill="#9a6b1e" text-anchor="middle">16</text>
+<text x="226" y="258.44444444444446" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">80 m</text>
+<circle cx="751.1" cy="252.4" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="863.0" cy="252.4" r="7" fill="#b0442a"/>
+<circle cx="1015.0" cy="252.4" r="6" fill="#2f5d78"/>
+<text x="863.0" y="239.4" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">13</text>
+<text x="1015.0" y="239.4" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">26</text>
+<text x="751.1" y="274.4" font-size="13" fill="#9a6b1e" text-anchor="middle">7.9</text>
+<text x="226" y="312.8888888888889" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">60 m</text>
+<circle cx="673.2" cy="306.9" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="785.2" cy="306.9" r="7" fill="#b0442a"/>
+<circle cx="937.1" cy="306.9" r="6" fill="#2f5d78"/>
+<text x="785.2" y="293.9" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">9.2</text>
+<text x="937.1" y="293.9" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">18</text>
+<text x="673.2" y="328.9" font-size="13" fill="#9a6b1e" text-anchor="middle">5.5</text>
+<text x="226" y="367.3333333333333" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">40 m</text>
+<circle cx="609.7" cy="361.3" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="721.6" cy="361.3" r="7" fill="#b0442a"/>
+<circle cx="873.5" cy="361.3" r="6" fill="#2f5d78"/>
+<text x="721.6" y="348.3" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">6.9</text>
+<text x="873.5" y="348.3" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">14</text>
+<text x="609.7" y="383.3" font-size="13" fill="#9a6b1e" text-anchor="middle">4.1</text>
+<text x="226" y="421.77777777777777" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">30 m</text>
+<circle cx="533.5" cy="415.8" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="645.5" cy="415.8" r="7" fill="#b0442a"/>
+<circle cx="797.4" cy="415.8" r="6" fill="#2f5d78"/>
+<text x="645.5" y="402.8" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">4.9</text>
+<text x="797.4" y="402.8" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">9.7</text>
+<text x="533.5" y="437.8" font-size="13" fill="#9a6b1e" text-anchor="middle">2.9</text>
+<text x="226" y="476.22222222222223" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">20 m</text>
+<circle cx="460.1" cy="470.2" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="572.0" cy="470.2" r="7" fill="#b0442a"/>
+<circle cx="723.9" cy="470.2" r="6" fill="#2f5d78"/>
+<text x="572.0" y="457.2" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">3.5</text>
+<text x="723.9" y="457.2" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">7.0</text>
+<text x="460.1" y="492.2" font-size="13" fill="#9a6b1e" text-anchor="middle">2.1</text>
+<text x="226" y="530.6666666666666" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">17 m</text>
+<circle cx="406.1" cy="524.7" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="518.1" cy="524.7" r="7" fill="#b0442a"/>
+<circle cx="670.0" cy="524.7" r="6" fill="#2f5d78"/>
+<text x="518.1" y="511.7" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">2.7</text>
+<text x="670.0" y="511.7" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">5.4</text>
+<text x="406.1" y="546.7" font-size="13" fill="#9a6b1e" text-anchor="middle">1.6</text>
+<text x="226" y="585.1111111111111" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">15 m</text>
+<circle cx="371.5" cy="579.1" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="483.4" cy="579.1" r="7" fill="#b0442a"/>
+<circle cx="635.3" cy="579.1" r="6" fill="#2f5d78"/>
+<text x="483.4" y="566.1" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">2.3</text>
+<text x="635.3" y="566.1" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">4.6</text>
+<text x="371.5" y="601.1" font-size="13" fill="#9a6b1e" text-anchor="middle">1.4</text>
+<text x="226" y="639.5555555555555" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">12 m</text>
+<circle cx="336.2" cy="633.6" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="448.2" cy="633.6" r="7" fill="#b0442a"/>
+<circle cx="600.1" cy="633.6" r="6" fill="#2f5d78"/>
+<text x="448.2" y="620.6" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">2.0</text>
+<text x="600.1" y="620.6" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">4.0</text>
+<text x="336.2" y="655.6" font-size="13" fill="#9a6b1e" text-anchor="middle">1.2</text>
+<text x="226" y="694.0" font-size="18" font-weight="700" fill="#1c1c1a" text-anchor="end">10 m</text>
+<circle cx="306.6" cy="688.0" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<circle cx="418.6" cy="688.0" r="7" fill="#b0442a"/>
+<circle cx="570.5" cy="688.0" r="6" fill="#2f5d78"/>
+<text x="418.6" y="675.0" font-size="15" font-weight="700" fill="#b0442a" text-anchor="middle">1.7</text>
+<text x="570.5" y="675.0" font-size="15" font-weight="700" fill="#2f5d78" text-anchor="middle">3.5</text>
+<text x="306.6" y="710.0" font-size="13" fill="#9a6b1e" text-anchor="middle">1.0</text>
+<rect x="800" y="578" width="410" height="96" fill="#fbfaf7" fill-opacity="0.92" stroke="#b0442a" stroke-width="2"/>
+<text x="820" y="610" font-size="17" font-weight="700" fill="#b0442a">Running a single radial?</text>
+<text x="820" y="634" font-size="15" fill="#55534e">Nothing averages out the ground coupling, so</text>
+<text x="820" y="656" font-size="15" fill="#55534e">aim for the 0.1&#955; column, not 0.05&#955;.</text>
+<circle cx="72" cy="785" r="5" fill="#fbfaf7" stroke="#9a6b1e" stroke-width="2"/>
+<text x="90" y="790" font-size="16" fill="#55534e">0.03&#955;</text>
+<circle cx="392" cy="785" r="7" fill="#b0442a"/>
+<text x="410" y="790" font-size="16" fill="#55534e">0.05&#955; (W8JI&#8217;s choice)</text>
+<circle cx="672" cy="785" r="6" fill="#2f5d78"/>
+<text x="690" y="790" font-size="16" fill="#55534e">0.1&#955; &#8212; fractions, not measured thresholds</text>
+<rect x="72" y="822" width="26" height="20" fill="#9a6b1e" fill-opacity="0.16" stroke="#d5d2cb" stroke-width="1"/>
+<text x="106" y="838" font-size="15" font-weight="700" fill="#1c1c1a">below 0.03&#955;</text>
+<text x="106" y="858" font-size="14" fill="#8a8781">close-coupled — more loss and detuning</text>
+<rect x="492" y="822" width="26" height="20" fill="#9a6b1e" fill-opacity="0.09" stroke="#d5d2cb" stroke-width="1"/>
+<text x="526" y="838" font-size="15" font-weight="700" fill="#1c1c1a">0.03&#955;–0.05&#955;</text>
+<text x="526" y="858" font-size="14" fill="#8a8781">marginal</text>
+<rect x="642" y="822" width="26" height="20" fill="#4a6b3c" fill-opacity="0.1" stroke="#d5d2cb" stroke-width="1"/>
+<text x="676" y="838" font-size="15" font-weight="700" fill="#1c1c1a">0.05&#955;–0.1&#955;</text>
+<text x="676" y="858" font-size="14" fill="#8a8781">workable</text>
+<rect x="792" y="822" width="26" height="20" fill="#4a6b3c" fill-opacity="0.2" stroke="#d5d2cb" stroke-width="1"/>
+<text x="826" y="838" font-size="15" font-weight="700" fill="#1c1c1a">above 0.1&#955;</text>
+<text x="826" y="858" font-size="14" fill="#8a8781">well decoupled</text>
+<text x="60" y="910" font-size="13" fill="#8a8781">Multiband: size for the lowest band you will use. Deploy the ground system first, then tune — adding radials shifts resonance.</text>
+<text x="60" y="932" font-size="13" fill="#8a8781">Heights in feet (1 ft = 0.305 m). Author calculation, &#955; = 984/f(MHz), two significant figures.</text>
+</g></svg>

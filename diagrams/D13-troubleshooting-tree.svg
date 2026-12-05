@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1020" width="1400" height="1020">
+<rect width="1400" height="1020" fill="#fbfaf7"/>
+<g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">Your SWR is misbehaving. Work down this list.</text>
+<text x="60" y="86" font-size="17" fill="#55534e">Do these in order &#8212; each test rules out one cause, and they are ordered quickest first.</text>
+<rect x="90" y="150" width="470" height="92" rx="6" fill="#b0442a" fill-opacity="0.12" stroke="#b0442a" stroke-width="2.5"/>
+<text x="106" y="178" font-size="16" font-weight="700" fill="#b0442a">1 &#183; Move the coax. Does the SWR shift?</text>
+<text x="106" y="202" font-size="14" fill="#55534e">Walk the feedline a few feet, or lift it</text>
+<text x="106" y="222" font-size="14" fill="#55534e">off the ground. Watch the analyser.</text>
+<rect x="640" y="150" width="690" height="132" rx="6" fill="#b0442a" fill-opacity="0.12" stroke="#b0442a" stroke-width="2.5"/>
+<text x="656" y="178" font-size="16" font-weight="700" fill="#b0442a">Common-mode current on the shield</text>
+<text x="656" y="202" font-size="14" fill="#55534e">The outside of your coax is acting as an extra radial.</text>
+<text x="656" y="222" font-size="14" fill="#55534e">Fit a choke of &#8805;5 k&#937; at the feedpoint. Add a second</text>
+<text x="656" y="242" font-size="14" fill="#55534e">at the radio only if chasing receive noise (K9YC).</text>
+<text x="656" y="262" font-size="14" fill="#55534e">This also lowers your receive noise floor.</text>
+<line x1="560" y1="196" x2="640" y2="196" stroke="#b0442a" stroke-width="2"/>
+<path d="M629,190 L640,196 L629,202" fill="none" stroke="#b0442a" stroke-width="2"/>
+<text x="600" y="187" font-size="14" font-weight="700" fill="#b0442a" text-anchor="middle">YES</text>
+<line x1="325.0" y1="242" x2="325.0" y2="324" stroke="#8a8781" stroke-width="2"/>
+<path d="M320.0,315 L325.0,324 L330.0,315" fill="none" stroke="#8a8781" stroke-width="2"/>
+<text x="337" y="268" font-size="14" font-weight="700" fill="#8a8781">NO</text>
+<rect x="90" y="324" width="470" height="92" rx="6" fill="#9a6b1e" fill-opacity="0.12" stroke="#9a6b1e" stroke-width="2.5"/>
+<text x="106" y="352" font-size="16" font-weight="700" fill="#9a6b1e">2 &#183; Touch or move one radial. Does it shift?</text>
+<text x="106" y="376" font-size="14" fill="#55534e">Nudge a single radial with a dry stick.</text>
+<text x="106" y="396" font-size="14" fill="#55534e">Any change at all counts.</text>
+<rect x="640" y="324" width="690" height="132" rx="6" fill="#9a6b1e" fill-opacity="0.12" stroke="#9a6b1e" stroke-width="2.5"/>
+<text x="656" y="352" font-size="16" font-weight="700" fill="#9a6b1e">Too few radials, or one is doing all the work</text>
+<text x="656" y="376" font-size="14" fill="#55534e">With few radials there is nothing to average the coupling out.</text>
+<text x="656" y="396" font-size="14" fill="#55534e">Add more &#8212; and make them SHORTER, not longer:</text>
+<text x="656" y="416" font-size="14" fill="#55534e">N6LF measured +3.08 dB going from four 33 ft radials</text>
+<text x="656" y="436" font-size="14" fill="#55534e">to four 21 ft, using 36% less wire.</text>
+<line x1="560" y1="370" x2="640" y2="370" stroke="#9a6b1e" stroke-width="2"/>
+<path d="M629,364 L640,370 L629,376" fill="none" stroke="#9a6b1e" stroke-width="2"/>
+<text x="600" y="361" font-size="14" font-weight="700" fill="#9a6b1e" text-anchor="middle">YES</text>
+<line x1="325.0" y1="416" x2="325.0" y2="498" stroke="#8a8781" stroke-width="2"/>
+<path d="M320.0,489 L325.0,498 L330.0,489" fill="none" stroke="#8a8781" stroke-width="2"/>
+<text x="337" y="442" font-size="14" font-weight="700" fill="#8a8781">NO</text>
+<rect x="90" y="498" width="470" height="92" rx="6" fill="#2f5d78" fill-opacity="0.12" stroke="#2f5d78" stroke-width="2.5"/>
+<text x="106" y="526" font-size="16" font-weight="700" fill="#2f5d78">3 &#183; Is the SWR dip broad and shallow?</text>
+<text x="106" y="550" font-size="14" fill="#55534e">A short loaded vertical should be sharp.</text>
+<text x="106" y="570" font-size="14" fill="#55534e">Broad and flat is a symptom, not a success.</text>
+<rect x="640" y="498" width="690" height="132" rx="6" fill="#2f5d78" fill-opacity="0.12" stroke="#2f5d78" stroke-width="2.5"/>
+<text x="656" y="526" font-size="16" font-weight="700" fill="#2f5d78">You are looking at loss, not a good match</text>
+<text x="656" y="550" font-size="14" fill="#55534e">Resistive loss damps the resonance and flattens the curve.</text>
+<text x="656" y="570" font-size="14" fill="#55534e">A 1.2:1 that never rises is often a worse antenna than</text>
+<text x="656" y="590" font-size="14" fill="#55534e">a 2:1 that climbs steeply either side.</text>
+<text x="656" y="610" font-size="14" fill="#55534e">A tuner at the radio will hide this, not fix it.</text>
+<line x1="560" y1="544" x2="640" y2="544" stroke="#2f5d78" stroke-width="2"/>
+<path d="M629,538 L640,544 L629,550" fill="none" stroke="#2f5d78" stroke-width="2"/>
+<text x="600" y="535" font-size="14" font-weight="700" fill="#2f5d78" text-anchor="middle">YES</text>
+<line x1="325.0" y1="590" x2="325.0" y2="672" stroke="#8a8781" stroke-width="2"/>
+<path d="M320.0,663 L325.0,672 L330.0,663" fill="none" stroke="#8a8781" stroke-width="2"/>
+<text x="337" y="616" font-size="14" font-weight="700" fill="#8a8781">NO</text>
+<rect x="90" y="672" width="470" height="92" rx="6" fill="#8a8781" fill-opacity="0.12" stroke="#8a8781" stroke-width="2.5"/>
+<text x="106" y="700" font-size="16" font-weight="700" fill="#8a8781">4 &#183; Needing far more coil than expected?</text>
+<text x="106" y="724" font-size="14" fill="#55534e">More turns than the band should want,</text>
+<text x="106" y="744" font-size="14" fill="#55534e">to reach resonance at all.</text>
+<rect x="640" y="672" width="690" height="132" rx="6" fill="#8a8781" fill-opacity="0.12" stroke="#8a8781" stroke-width="2.5"/>
+<text x="656" y="700" font-size="16" font-weight="700" fill="#8a8781">Possibly an inadequate ground system</text>
+<text x="656" y="724" font-size="14" fill="#55534e">Plausible, and widely repeated &#8212; but the physical argument</text>
+<text x="656" y="744" font-size="14" fill="#55534e">is weaker than it looks and no source measures it.</text>
+<text x="656" y="764" font-size="14" fill="#55534e">Treat as a hint that something is wrong, never as a diagnosis.</text>
+<text x="656" y="784" font-size="14" fill="#55534e">Confirm with tests 1 and 2 before acting.</text>
+<line x1="560" y1="718" x2="640" y2="718" stroke="#8a8781" stroke-width="2"/>
+<path d="M629,712 L640,718 L629,724" fill="none" stroke="#8a8781" stroke-width="2"/>
+<text x="600" y="709" font-size="14" font-weight="700" fill="#8a8781" text-anchor="middle">YES</text>
+<rect x="90" y="846" width="470" height="76" rx="6" fill="#4a6b3c" fill-opacity="0.12" stroke="#4a6b3c" stroke-width="2.5"/>
+<text x="106" y="876" font-size="16" font-weight="700" fill="#4a6b3c">All four clean?</text>
+<text x="106" y="902" font-size="14" fill="#55534e">Then trim to resonance and go operate.</text>
+<text x="60" y="1000" font-size="13" fill="#8a8781">Test 4 is included because it is widely repeated, and flagged because it is not sourced. Everything else here traces to N6LF, K9YC or ARRL &#8212; see the reference document.</text>
+</g></svg>

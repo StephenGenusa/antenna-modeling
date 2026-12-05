@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 880" width="1400" height="880">
+<rect width="1400" height="880" fill="#fbfaf7"/>
+<g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">How much ground screen does each band actually need?</text>
+<text x="60" y="86" font-size="17" fill="#55534e">Squares are drawn to true relative area. Target radius 0.1&#955;. The small solid rectangle is one 4&#215;6 ft cloth.</text>
+<rect x="60.0" y="148.9" width="651.1" height="651.1" fill="#2f5d78" fill-opacity="0.06" stroke="#1c1c1a" stroke-width="2.5"/>
+<rect x="60.0" y="458.5" width="341.5" height="341.5" fill="#2f5d78" fill-opacity="0.10" stroke="#1c1c1a" stroke-width="2.5"/>
+<rect x="60.0" y="627.4" width="172.6" height="172.6" fill="#2f5d78" fill-opacity="0.15" stroke="#1c1c1a" stroke-width="2.5"/>
+<rect x="60.0" y="714.3" width="85.7" height="85.7" fill="#2f5d78" fill-opacity="0.22" stroke="#1c1c1a" stroke-width="2.5"/>
+<text x="78" y="182.9" font-size="22" font-weight="700" fill="#1c1c1a">80 m</text>
+<text x="78" y="206.9" font-size="16" fill="#55534e">26 ft radius &#183; 2,160 sq ft</text>
+<text x="78" y="227.9" font-size="16" font-weight="700" fill="#b0442a">90 cloths</text>
+<text x="78" y="492.5" font-size="22" font-weight="700" fill="#1c1c1a">40 m</text>
+<text x="78" y="516.5" font-size="16" fill="#55534e">14 ft radius &#183; 595 sq ft</text>
+<text x="78" y="537.5" font-size="16" font-weight="700" fill="#b0442a">25 cloths</text>
+<line x1="234.6" y1="636" x2="422" y2="636" stroke="#55534e" stroke-width="1"/>
+<circle cx="234.6" cy="636" r="3" fill="#55534e"/>
+<text x="432" y="643" font-size="22" font-weight="700" fill="#1c1c1a">20 m</text>
+<text x="504" y="643" font-size="16" fill="#55534e">7 ft radius &#183; 152 sq ft</text>
+<text x="432" y="666" font-size="16" font-weight="700" fill="#b0442a">6 cloths</text>
+<line x1="147.7" y1="712" x2="422" y2="712" stroke="#55534e" stroke-width="1"/>
+<circle cx="147.7" cy="712" r="3" fill="#55534e"/>
+<text x="432" y="719" font-size="22" font-weight="700" fill="#1c1c1a">10 m</text>
+<text x="504" y="719" font-size="16" fill="#55534e">3.5 ft radius &#183; 37 sq ft</text>
+<text x="432" y="742" font-size="16" font-weight="700" fill="#b0442a">1.5 cloths</text>
+<rect x="60.0" y="716.0" width="56.0" height="84.0" fill="#b0442a" fill-opacity="0.9" stroke="#b0442a" stroke-width="2.5"/>
+<line x1="118.0" y1="784" x2="422" y2="784" stroke="#b0442a" stroke-width="1"/>
+<circle cx="118.0" cy="784" r="3" fill="#b0442a"/>
+<text x="432" y="791" font-size="17" font-weight="700" fill="#b0442a">one 4&#215;6 ft cloth = 24 sq ft</text>
+<text x="760" y="116" font-size="19" font-weight="700" fill="#1c1c1a">Every band</text>
+<text x="760" y="150" font-size="14" font-weight="700" fill="#8a8781">Band</text>
+<text x="910" y="150" font-size="14" font-weight="700" fill="#8a8781">0.1&#955; radius</text>
+<text x="1080" y="150" font-size="14" font-weight="700" fill="#8a8781">Area needed</text>
+<text x="1260" y="150" font-size="14" font-weight="700" fill="#8a8781">4&#215;6 cloths</text>
+<line x1="760" y1="162" x2="1360" y2="162" stroke="#1c1c1a" stroke-width="1.5"/>
+<rect x="750" y="164" width="620" height="40" fill="#e8d5cd" fill-opacity="0.45"/>
+<text x="760" y="190" font-size="17" font-weight="700" fill="#1c1c1a">80 m</text>
+<text x="910" y="190" font-size="17" fill="#1c1c1a">26 ft</text>
+<text x="1080" y="190" font-size="17" fill="#1c1c1a">2,160 sq ft</text>
+<text x="1260" y="190" font-size="17" font-weight="700" fill="#b0442a">90</text>
+<line x1="760" y1="204" x2="1360" y2="204" stroke="#d5d2cb" stroke-width="1"/>
+<text x="760" y="236" font-size="17" font-weight="400" fill="#55534e">60 m</text>
+<text x="910" y="236" font-size="17" fill="#55534e">18 ft</text>
+<text x="1080" y="236" font-size="17" fill="#55534e">1,060 sq ft</text>
+<text x="1260" y="236" font-size="17" font-weight="700" fill="#55534e">44</text>
+<line x1="760" y1="250" x2="1360" y2="250" stroke="#d5d2cb" stroke-width="1"/>
+<rect x="750" y="256" width="620" height="40" fill="#e8d5cd" fill-opacity="0.45"/>
+<text x="760" y="282" font-size="17" font-weight="700" fill="#1c1c1a">40 m</text>
+<text x="910" y="282" font-size="17" fill="#1c1c1a">14 ft</text>
+<text x="1080" y="282" font-size="17" fill="#1c1c1a">595 sq ft</text>
+<text x="1260" y="282" font-size="17" font-weight="700" fill="#b0442a">25</text>
+<line x1="760" y1="296" x2="1360" y2="296" stroke="#d5d2cb" stroke-width="1"/>
+<text x="760" y="328" font-size="17" font-weight="400" fill="#55534e">30 m</text>
+<text x="910" y="328" font-size="17" fill="#55534e">10 ft</text>
+<text x="1080" y="328" font-size="17" fill="#55534e">300 sq ft</text>
+<text x="1260" y="328" font-size="17" font-weight="700" fill="#55534e">12</text>
+<line x1="760" y1="342" x2="1360" y2="342" stroke="#d5d2cb" stroke-width="1"/>
+<text x="760" y="374" font-size="17" font-weight="400" fill="#55534e">20 m</text>
+<text x="910" y="374" font-size="17" fill="#55534e">7 ft</text>
+<text x="1080" y="374" font-size="17" fill="#55534e">152 sq ft</text>
+<text x="1260" y="374" font-size="17" font-weight="700" fill="#55534e">6</text>
+<line x1="760" y1="388" x2="1360" y2="388" stroke="#d5d2cb" stroke-width="1"/>
+<text x="760" y="420" font-size="17" font-weight="400" fill="#55534e">17 m</text>
+<text x="910" y="420" font-size="17" fill="#55534e">5.4 ft</text>
+<text x="1080" y="420" font-size="17" fill="#55534e">93 sq ft</text>
+<text x="1260" y="420" font-size="17" font-weight="700" fill="#55534e">4</text>
+<line x1="760" y1="434" x2="1360" y2="434" stroke="#d5d2cb" stroke-width="1"/>
+<text x="760" y="466" font-size="17" font-weight="400" fill="#55534e">15 m</text>
+<text x="910" y="466" font-size="17" fill="#55534e">4.6 ft</text>
+<text x="1080" y="466" font-size="17" fill="#55534e">68 sq ft</text>
+<text x="1260" y="466" font-size="17" font-weight="700" fill="#55534e">3</text>
+<line x1="760" y1="480" x2="1360" y2="480" stroke="#d5d2cb" stroke-width="1"/>
+<text x="760" y="512" font-size="17" font-weight="400" fill="#55534e">12 m</text>
+<text x="910" y="512" font-size="17" fill="#55534e">4.0 ft</text>
+<text x="1080" y="512" font-size="17" fill="#55534e">49 sq ft</text>
+<text x="1260" y="512" font-size="17" font-weight="700" fill="#55534e">2</text>
+<line x1="760" y1="526" x2="1360" y2="526" stroke="#d5d2cb" stroke-width="1"/>
+<rect x="750" y="532" width="620" height="40" fill="#e8d5cd" fill-opacity="0.45"/>
+<text x="760" y="558" font-size="17" font-weight="700" fill="#1c1c1a">10 m</text>
+<text x="910" y="558" font-size="17" fill="#1c1c1a">3.5 ft</text>
+<text x="1080" y="558" font-size="17" fill="#1c1c1a">37 sq ft</text>
+<text x="1260" y="558" font-size="17" font-weight="700" fill="#b0442a">1.5</text>
+<line x1="760" y1="572" x2="1360" y2="572" stroke="#d5d2cb" stroke-width="1"/>
+<rect x="750" y="616" width="620" height="128" fill="none" stroke="#b0442a" stroke-width="2"/>
+<text x="766" y="644" font-size="17" font-weight="700" fill="#b0442a">Why the numbers explode</text>
+<text x="766" y="670" font-size="15" fill="#55534e">Return current density falls as 1/r, so the loss integral is</text>
+<text x="766" y="691" font-size="15" fill="#55534e">logarithmic: every equal increment of benefit costs 4&#215; the area.</text>
+<text x="766" y="712" font-size="15" fill="#55534e">One undersized cloth on 40 m still captures roughly 40% of</text>
+<text x="766" y="733" font-size="15" fill="#55534e">near-field ground loss — rate-limited, not futile.</text>
+<text x="60" y="862" font-size="13" fill="#8a8781">Author calculation from J&#8347; = I/(2&#960;r). Squares of equal area, side = &#8730;area, drawn at 14 px per foot.</text>
+</g></svg>

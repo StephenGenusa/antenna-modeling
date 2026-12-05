@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+<rect width="1400" height="900" fill="#fbfaf7"/>
+<g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">What a better loading coil actually buys you</text>
+<text x="60" y="86" font-size="17" fill="#55534e">Base-loaded 17 ft whip on 40 m: R<tspan baseline-shift="sub" font-size="12">rad</tspan> = 5.8 &#937;, loading +j400 &#937;, so a coil of quality Q adds 400/Q &#937; of loss in series.</text>
+<text x="90" y="150" font-size="19" font-weight="700" fill="#1c1c1a">Where the ohms go</text>
+<text x="90" y="174" font-size="14" fill="#8a8781">bar height = total series resistance; only the dark part radiates</text>
+<rect x="90" y="544.9" width="76" height="55.1" fill="#b0442a" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="128.0" y="577.5" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">5.8</text>
+<rect x="90" y="506.9" width="76" height="38.0" fill="#9a6b1e" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="128.0" y="530.9" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">4.0</text>
+<text x="128.0" y="622" font-size="14" font-weight="700" fill="#1c1c1a" text-anchor="middle">Q=100</text>
+<text x="128.0" y="494.9" font-size="15" font-weight="700" fill="#1c1c1a" text-anchor="middle">-2.3 dB</text>
+<rect x="172" y="544.9" width="76" height="55.1" fill="#b0442a" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="210.0" y="577.5" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">5.8</text>
+<rect x="172" y="532.2" width="76" height="12.7" fill="#9a6b1e" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="210.0" y="622" font-size="14" font-weight="700" fill="#1c1c1a" text-anchor="middle">Q=300</text>
+<text x="210.0" y="520.2" font-size="15" font-weight="700" fill="#1c1c1a" text-anchor="middle">-0.9 dB</text>
+<text x="169" y="646" font-size="14" fill="#55534e" text-anchor="middle">perfect ground</text>
+<text x="169" y="666" font-size="14" font-weight="700" fill="#b0442a" text-anchor="middle">Q pays 1.38 dB</text>
+<rect x="288" y="544.9" width="76" height="55.1" fill="#b0442a" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="326.0" y="577.5" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">5.8</text>
+<rect x="288" y="506.9" width="76" height="38.0" fill="#9a6b1e" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="326.0" y="530.9" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">4.0</text>
+<rect x="288" y="411.9" width="76" height="95.0" fill="#8a8781" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="326.0" y="464.4" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">10.0</text>
+<text x="326.0" y="622" font-size="14" font-weight="700" fill="#1c1c1a" text-anchor="middle">Q=100</text>
+<text x="326.0" y="399.9" font-size="15" font-weight="700" fill="#1c1c1a" text-anchor="middle">-5.3 dB</text>
+<rect x="370" y="544.9" width="76" height="55.1" fill="#b0442a" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="408.0" y="577.5" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">5.8</text>
+<rect x="370" y="532.2" width="76" height="12.7" fill="#9a6b1e" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<rect x="370" y="437.2" width="76" height="95.0" fill="#8a8781" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="408.0" y="489.7" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">10.0</text>
+<text x="408.0" y="622" font-size="14" font-weight="700" fill="#1c1c1a" text-anchor="middle">Q=300</text>
+<text x="408.0" y="425.2" font-size="15" font-weight="700" fill="#1c1c1a" text-anchor="middle">-4.7 dB</text>
+<text x="367" y="646" font-size="14" fill="#55534e" text-anchor="middle">good radial field</text>
+<text x="367" y="666" font-size="14" font-weight="700" fill="#b0442a" text-anchor="middle">Q pays 0.63 dB</text>
+<rect x="486" y="544.9" width="76" height="55.1" fill="#b0442a" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="524.0" y="577.5" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">5.8</text>
+<rect x="486" y="506.9" width="76" height="38.0" fill="#9a6b1e" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="524.0" y="530.9" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">4.0</text>
+<rect x="486" y="269.4" width="76" height="237.5" fill="#8a8781" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="524.0" y="393.1" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">25.0</text>
+<text x="524.0" y="622" font-size="14" font-weight="700" fill="#1c1c1a" text-anchor="middle">Q=100</text>
+<text x="524.0" y="257.4" font-size="15" font-weight="700" fill="#1c1c1a" text-anchor="middle">-7.8 dB</text>
+<rect x="568" y="544.9" width="76" height="55.1" fill="#b0442a" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="606.0" y="577.5" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">5.8</text>
+<rect x="568" y="532.2" width="76" height="12.7" fill="#9a6b1e" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<rect x="568" y="294.7" width="76" height="237.5" fill="#8a8781" fill-opacity="0.85" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="606.0" y="418.5" font-size="13" fill="#fbfaf7" text-anchor="middle" font-weight="700">25.0</text>
+<text x="606.0" y="622" font-size="14" font-weight="700" fill="#1c1c1a" text-anchor="middle">Q=300</text>
+<text x="606.0" y="282.7" font-size="15" font-weight="700" fill="#1c1c1a" text-anchor="middle">-7.4 dB</text>
+<text x="565" y="646" font-size="14" fill="#55534e" text-anchor="middle">a few radials on dry dirt</text>
+<text x="565" y="666" font-size="14" font-weight="700" fill="#b0442a" text-anchor="middle">Q pays 0.35 dB</text>
+<line x1="76" y1="600" x2="660" y2="600" stroke="#1c1c1a" stroke-width="1.5"/>
+<rect x="90" y="686" width="18" height="14" fill="#b0442a" fill-opacity="0.85"/>
+<text x="116" y="698" font-size="14" fill="#55534e">radiation resistance &#8212; the only useful ohms</text>
+<rect x="90" y="710" width="18" height="14" fill="#9a6b1e" fill-opacity="0.85"/>
+<text x="116" y="722" font-size="14" fill="#55534e">coil loss = 400/Q</text>
+<rect x="90" y="734" width="18" height="14" fill="#8a8781" fill-opacity="0.85"/>
+<text x="116" y="746" font-size="14" fill="#55534e">ground loss</text>
+<text x="800" y="150" font-size="19" font-weight="700" fill="#1c1c1a">What tripling Q (100 &#8594; 300) is worth</text>
+<text x="800" y="174" font-size="14" fill="#8a8781">the worse your ground, the less a good coil can do for you</text>
+<line x1="800" y1="560.0" x2="1310" y2="560.0" stroke="#d5d2cb" stroke-width="1"/>
+<text x="788" y="565.0" font-size="14" fill="#8a8781" text-anchor="end">0.0</text>
+<line x1="800" y1="453.8" x2="1310" y2="453.8" stroke="#d5d2cb" stroke-width="1"/>
+<text x="788" y="458.8" font-size="14" fill="#8a8781" text-anchor="end">0.5</text>
+<line x1="800" y1="347.5" x2="1310" y2="347.5" stroke="#d5d2cb" stroke-width="1"/>
+<text x="788" y="352.5" font-size="14" fill="#8a8781" text-anchor="end">1.0</text>
+<line x1="800" y1="241.2" x2="1310" y2="241.2" stroke="#d5d2cb" stroke-width="1"/>
+<text x="788" y="246.2" font-size="14" fill="#8a8781" text-anchor="end">1.5</text>
+<text x="800.0" y="586" font-size="14" fill="#8a8781" text-anchor="middle">0</text>
+<text x="898.1" y="586" font-size="14" fill="#8a8781" text-anchor="middle">5</text>
+<text x="996.2" y="586" font-size="14" fill="#8a8781" text-anchor="middle">10</text>
+<text x="1094.2" y="586" font-size="14" fill="#8a8781" text-anchor="middle">15</text>
+<text x="1192.3" y="586" font-size="14" fill="#8a8781" text-anchor="middle">20</text>
+<text x="1290.4" y="586" font-size="14" fill="#8a8781" text-anchor="middle">25</text>
+<text x="1055" y="612" font-size="15" fill="#55534e" text-anchor="middle">ground loss resistance (&#937;)</text>
+<text x="744" y="390" font-size="15" fill="#55534e" text-anchor="middle" transform="rotate(-90 744 390)">dB gained</text>
+<path d="M800.0,266.9 L809.8,283.5 L819.6,298.3 L829.4,311.6 L839.2,323.6 L849.0,334.5 L858.8,344.4 L868.7,353.5 L878.5,361.8 L888.3,369.5 L898.1,376.7 L907.9,383.3 L917.7,389.4 L927.5,395.1 L937.3,400.5 L947.1,405.5 L956.9,410.2 L966.7,414.7 L976.5,418.8 L986.3,422.8 L996.2,426.5 L1006.0,430.0 L1015.8,433.4 L1025.6,436.6 L1035.4,439.6 L1045.2,442.5 L1055.0,445.2 L1064.8,447.8 L1074.6,450.3 L1084.4,452.7 L1094.2,455.0 L1104.0,457.2 L1113.8,459.3 L1123.7,461.3 L1133.5,463.3 L1143.3,465.1 L1153.1,466.9 L1162.9,468.7 L1172.7,470.3 L1182.5,471.9 L1192.3,473.5 L1202.1,475.0 L1211.9,476.4 L1221.7,477.8 L1231.5,479.2 L1241.3,480.5 L1251.2,481.7 L1261.0,483.0 L1270.8,484.2 L1280.6,485.3 L1290.4,486.4 L1300.2,487.5 L1310.0,488.6" fill="none" stroke="#b0442a" stroke-width="3.5"/>
+<circle cx="800.0" cy="266.9" r="6" fill="#b0442a"/>
+<text x="810.0" y="256.9" font-size="14" font-weight="700" fill="#b0442a">1.38 dB</text>
+<circle cx="996.2" cy="426.5" r="6" fill="#b0442a"/>
+<text x="1006.2" y="416.5" font-size="14" font-weight="700" fill="#b0442a">0.63 dB</text>
+<circle cx="1290.4" cy="486.4" r="6" fill="#b0442a"/>
+<text x="1300.4" y="476.4" font-size="14" font-weight="700" fill="#b0442a">0.35 dB</text>
+<rect x="790" y="660" width="520" height="130" fill="none" stroke="#2f5d78" stroke-width="2"/>
+<text x="806" y="690" font-size="16" font-weight="700" fill="#2f5d78">Two published findings that point the same way</text>
+<text x="806" y="714" font-size="14" fill="#55534e">W8JI: doubling coil Q gains 2.8 dB over perfect ground,</text>
+<text x="806" y="734" font-size="14" fill="#55534e">but only 0.8 dB over poor ground.</text>
+<text x="806" y="754" font-size="14" fill="#55534e">Raising the coil runs the other way — on this whip ~0.1 dB</text>
+<text x="806" y="774" font-size="14" fill="#55534e">over perfect ground, ~1 dB over poor (NEC). Both roads end at the radials.</text>
+<rect x="60" y="782" width="700" height="72" fill="#b0442a" fill-opacity="0.07" stroke="#b0442a" stroke-width="2"/>
+<text x="78" y="810" font-size="17" font-weight="700" fill="#b0442a">Fix the ground first, then buy the better coil.</text>
+<text x="78" y="834" font-size="15" fill="#55534e">A high-Q coil over a bad ground system is money spent on the wrong 0.3 dB.</text>
+<text x="60" y="882" font-size="13" fill="#8a8781">Curve is author calculation from the worked example. The two boxed findings are cited, not computed &#8212; see the reference document.</text>
+</g></svg>

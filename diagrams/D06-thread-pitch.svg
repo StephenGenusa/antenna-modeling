@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1140" width="1400" height="1140">
+<rect width="1400" height="1140" fill="#fbfaf7"/>
+<g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<text x="60" y="56" font-size="30" font-weight="700" fill="#1c1c1a">Four threads that look the same and are not</text>
+<text x="60" y="86" font-size="17" fill="#55534e">Drawn to true scale. If you cannot tell these apart on the page, you cannot tell them apart in a parking lot at dawn either.</text>
+<text x="90" y="174.5" font-size="23" font-weight="700" fill="#4a6b3c">3/8"-24 UNF</text>
+<text x="90" y="198.5" font-size="15" font-weight="700" fill="#1c1c1a">The US antenna standard</text>
+<text x="90" y="218.5" font-size="13" fill="#8a8781">Whips, stud mounts, Hustler masts, mobile gear</text>
+<rect x="90" y="232.5" width="322.4" height="195.0" fill="#4a6b3c" fill-opacity="0.10" stroke="none"/>
+<polyline points="90.0,232.5 100.8,239.5 111.7,232.5 122.5,239.5 133.3,232.5 144.2,239.5 155.0,232.5 165.8,239.5 176.7,232.5 187.5,239.5 198.3,232.5 209.2,239.5 220.0,232.5 230.8,239.5 241.7,232.5 252.5,239.5 263.3,232.5 274.2,239.5 285.0,232.5 295.8,239.5 306.7,232.5 317.5,239.5 328.3,232.5 339.2,239.5 350.0,232.5 360.8,239.5 371.7,232.5 382.5,239.5 393.3,232.5 404.2,239.5" fill="none" stroke="#4a6b3c" stroke-width="2.5"/>
+<polyline points="90.0,427.5 100.8,420.5 111.7,427.5 122.5,420.5 133.3,427.5 144.2,420.5 155.0,427.5 165.8,420.5 176.7,427.5 187.5,420.5 198.3,427.5 209.2,420.5 220.0,427.5 230.8,420.5 241.7,427.5 252.5,420.5 263.3,427.5 274.2,420.5 285.0,427.5 295.8,420.5 306.7,427.5 317.5,420.5 328.3,427.5 339.2,420.5 350.0,427.5 360.8,420.5 371.7,427.5 382.5,420.5 393.3,427.5 404.2,420.5" fill="none" stroke="#4a6b3c" stroke-width="2.5"/>
+<line x1="90" y1="232.5" x2="90" y2="427.5" stroke="#4a6b3c" stroke-width="2.5"/>
+<line x1="133.3" y1="449.5" x2="155.0" y2="449.5" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="133.3" y1="443.5" x2="133.3" y2="455.5" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="155.0" y1="443.5" x2="155.0" y2="455.5" stroke="#1c1c1a" stroke-width="1.5"/>
+<text x="167.0" y="454.5" font-size="14" fill="#55534e">24 TPI &#183; pitch 0.0417&#8221;</text>
+<text x="90.0" y="477.5" font-size="14" fill="#55534e">major &#8709; 0.3750&#8221; (9.52 mm) &#183; 14 threads shown in 0.62&#8221;</text>
+<text x="770" y="174.5" font-size="23" font-weight="700" fill="#b0442a">3/8"-16 UNC</text>
+<text x="770" y="198.5" font-size="15" font-weight="700" fill="#1c1c1a">The hardware-store trap</text>
+<text x="770" y="218.5" font-size="13" fill="#8a8781">All-thread on the same rack &#8212; and the larger camera-tripod thread (ISO 1222)</text>
+<rect x="770" y="232.5" width="322.4" height="195.0" fill="#b0442a" fill-opacity="0.10" stroke="none"/>
+<polyline points="770.0,232.5 786.2,239.5 802.5,232.5 818.8,239.5 835.0,232.5 851.2,239.5 867.5,232.5 883.8,239.5 900.0,232.5 916.2,239.5 932.5,232.5 948.8,239.5 965.0,232.5 981.2,239.5 997.5,232.5 1013.8,239.5 1030.0,232.5 1046.2,239.5 1062.5,232.5 1078.8,239.5" fill="none" stroke="#b0442a" stroke-width="2.5"/>
+<polyline points="770.0,427.5 786.2,420.5 802.5,427.5 818.8,420.5 835.0,427.5 851.2,420.5 867.5,427.5 883.8,420.5 900.0,427.5 916.2,420.5 932.5,427.5 948.8,420.5 965.0,427.5 981.2,420.5 997.5,427.5 1013.8,420.5 1030.0,427.5 1046.2,420.5 1062.5,427.5 1078.8,420.5" fill="none" stroke="#b0442a" stroke-width="2.5"/>
+<line x1="770" y1="232.5" x2="770" y2="427.5" stroke="#b0442a" stroke-width="2.5"/>
+<line x1="835.0" y1="449.5" x2="867.5" y2="449.5" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="835.0" y1="443.5" x2="835.0" y2="455.5" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="867.5" y1="443.5" x2="867.5" y2="455.5" stroke="#1c1c1a" stroke-width="1.5"/>
+<text x="879.5" y="454.5" font-size="14" fill="#55534e">16 TPI &#183; pitch 0.0625&#8221;</text>
+<text x="770.0" y="477.5" font-size="14" fill="#55534e">major &#8709; 0.3750&#8221; (9.52 mm) &#183; 9 threads shown in 0.62&#8221;</text>
+<text x="90" y="499.6" font-size="23" font-weight="700" fill="#2f5d78">M10&#215;1.0</text>
+<text x="90" y="523.6" font-size="15" font-weight="700" fill="#1c1c1a">Gabil, Japanese whips</text>
+<text x="90" y="543.6" font-size="13" fill="#8a8781">Gabil GRA-7350T/TC, GRA-AT330T, GRA-RPG, GRA-M105</text>
+<rect x="90" y="557.6" width="322.4" height="204.7" fill="#2f5d78" fill-opacity="0.10" stroke="none"/>
+<polyline points="90.0,557.6 100.2,564.6 110.5,557.6 120.7,564.6 130.9,557.6 141.2,564.6 151.4,557.6 161.7,564.6 171.9,557.6 182.1,564.6 192.4,557.6 202.6,564.6 212.8,557.6 223.1,564.6 233.3,557.6 243.5,564.6 253.8,557.6 264.0,564.6 274.3,557.6 284.5,564.6 294.7,557.6 305.0,564.6 315.2,557.6 325.4,564.6 335.7,557.6 345.9,564.6 356.1,557.6 366.4,564.6 376.6,557.6 386.9,564.6 397.1,557.6 407.3,564.6" fill="none" stroke="#2f5d78" stroke-width="2.5"/>
+<polyline points="90.0,762.4 100.2,755.4 110.5,762.4 120.7,755.4 130.9,762.4 141.2,755.4 151.4,762.4 161.7,755.4 171.9,762.4 182.1,755.4 192.4,762.4 202.6,755.4 212.8,762.4 223.1,755.4 233.3,762.4 243.5,755.4 253.8,762.4 264.0,755.4 274.3,762.4 284.5,755.4 294.7,762.4 305.0,755.4 315.2,762.4 325.4,755.4 335.7,762.4 345.9,755.4 356.1,762.4 366.4,755.4 376.6,762.4 386.9,755.4 397.1,762.4 407.3,755.4" fill="none" stroke="#2f5d78" stroke-width="2.5"/>
+<line x1="90" y1="557.6" x2="90" y2="762.4" stroke="#2f5d78" stroke-width="2.5"/>
+<line x1="130.9" y1="784.4" x2="151.4" y2="784.4" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="130.9" y1="778.4" x2="130.9" y2="790.4" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="151.4" y1="778.4" x2="151.4" y2="790.4" stroke="#1c1c1a" stroke-width="1.5"/>
+<text x="163.4" y="789.4" font-size="14" fill="#55534e">pitch 1.0 mm &#183; 25.4 TPI</text>
+<text x="90.0" y="812.4" font-size="14" fill="#55534e">major &#8709; 0.3937&#8221; (10.00 mm) &#183; 15 threads shown in 0.62&#8221;</text>
+<text x="770" y="499.6" font-size="23" font-weight="700" fill="#9a6b1e">M10&#215;1.5</text>
+<text x="770" y="523.6" font-size="15" font-weight="700" fill="#1c1c1a">China-made telescopic whips</text>
+<text x="770" y="543.6" font-size="13" fill="#8a8781">Gabil&#8217;s own warning: &#8220;M10-1.0 &#8800; M10-1.5&#8221;</text>
+<rect x="770" y="557.6" width="322.4" height="204.7" fill="#9a6b1e" fill-opacity="0.10" stroke="none"/>
+<polyline points="770.0,557.6 785.4,564.6 800.7,557.6 816.1,564.6 831.4,557.6 846.8,564.6 862.1,557.6 877.5,564.6 892.8,557.6 908.2,564.6 923.5,557.6 938.9,564.6 954.3,557.6 969.6,564.6 985.0,557.6 1000.3,564.6 1015.7,557.6 1031.0,564.6 1046.4,557.6 1061.7,564.6 1077.1,557.6 1092.4,564.6" fill="none" stroke="#9a6b1e" stroke-width="2.5"/>
+<polyline points="770.0,762.4 785.4,755.4 800.7,762.4 816.1,755.4 831.4,762.4 846.8,755.4 862.1,762.4 877.5,755.4 892.8,762.4 908.2,755.4 923.5,762.4 938.9,755.4 954.3,762.4 969.6,755.4 985.0,762.4 1000.3,755.4 1015.7,762.4 1031.0,755.4 1046.4,762.4 1061.7,755.4 1077.1,762.4 1092.4,755.4" fill="none" stroke="#9a6b1e" stroke-width="2.5"/>
+<line x1="770" y1="557.6" x2="770" y2="762.4" stroke="#9a6b1e" stroke-width="2.5"/>
+<line x1="831.4" y1="784.4" x2="862.1" y2="784.4" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="831.4" y1="778.4" x2="831.4" y2="790.4" stroke="#1c1c1a" stroke-width="1.5"/>
+<line x1="862.1" y1="778.4" x2="862.1" y2="790.4" stroke="#1c1c1a" stroke-width="1.5"/>
+<text x="874.1" y="789.4" font-size="14" fill="#55534e">pitch 1.5 mm &#183; 16.9 TPI</text>
+<text x="770.0" y="812.4" font-size="14" fill="#55534e">major &#8709; 0.3937&#8221; (10.00 mm) &#183; 10 threads shown in 0.62&#8221;</text>
+<line x1="60" y1="840" x2="1340" y2="840" stroke="#d5d2cb" stroke-width="1"/>
+<text x="60" y="880" font-size="20" font-weight="700" fill="#b0442a">The three pairs that will cross-thread and ruin a mount</text>
+<text x="60" y="914" font-size="17" font-weight="700" fill="#1c1c1a">3/8"-24  vs  3/8"-16</text>
+<text x="420" y="914" font-size="15" fill="#55534e">Identical diameter. Starts by hand, jams two turns in, then takes the threads with it.</text>
+<text x="420" y="935" font-size="14" fill="#8a8781">Both sit on the same hardware-store rack. Read the label, not the shelf.</text>
+<text x="60" y="980" font-size="17" font-weight="700" fill="#1c1c1a">3/8"-24  vs  M10&#215;1.0</text>
+<text x="420" y="980" font-size="15" fill="#55534e">Diameters differ by 5%, pitches by 6%. The closest and most deceptive pair here.</text>
+<text x="420" y="1001" font-size="14" fill="#8a8781">An M10&#215;1.0 whip will bite into a 3/8"-24 mount far enough to feel right.</text>
+<text x="60" y="1046" font-size="17" font-weight="700" fill="#1c1c1a">M10&#215;1.0  vs  M10&#215;1.5</text>
+<text x="420" y="1046" font-size="15" fill="#55534e">Same diameter, pitch differs 1.5&#215;. This is the one Gabil puts a warning banner on.</text>
+<text x="420" y="1067" font-size="14" fill="#8a8781">&#8220;Adapters A and C may look identical but use different thread pitches.&#8221;</text>
+<text x="60" y="1120" font-size="13" fill="#8a8781">Diameters and pitches computed from the Unified and ISO metric standards and drawn at 520 px per inch. M10&#215;1.25 is a real ISO pitch but no antenna vendor documents it &#8212; it is not shown.</text>
+</g></svg>

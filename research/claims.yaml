@@ -1,0 +1,270 @@
+# CLAIMS LEDGER
+#
+# One entry per load-bearing claim in portable-vertical-reference.md.
+# The point is that the JUDGEMENT happens once, here, and is then enforced
+# mechanically by tools/check_claims.py forever after.
+#
+# The two fields that exist because of real errors in this project's history:
+#
+#   applies_to  Which antenna the figure was obtained on. The document spent a
+#               long time quoting on-ground radial data in a section about
+#               elevated radials, and full-size-vertical data as though it
+#               described a loaded whip. This field makes that a build failure.
+#
+#   precision   What the source actually supports. "About 3 nm" became "4 nm"
+#               and then "13.6 uF" in an earlier edition, and a reactance good
+#               only for its sign was published to three figures.
+#
+# FIELDS
+#   id           slug, stable, referenced by checker output
+#   value        the published figure, exactly as it appears in the document
+#   unit         for readability
+#   source       citation as printed in Appendix C
+#   provenance   MATH | MEASURED | MODELLED | STANDARD | DERIVED   (Appendix D)
+#   applies_to   config-a | config-b | both | any            (see note above)
+#   measured_on  free text: the antenna the source actually used
+#   precision    what may be quoted; "sign only" is a legitimate value
+#   transfers    how it carries to the other configuration, and why
+#   sections     document sections that use it
+#   caveat       anything a reader must be told alongside the number
+
+claims:
+
+# ---------------------------------------------------------------- radiation resistance
+- id: rrad-quarter-wave
+  value: "36.6"
+  unit: ohm
+  source: "ARRL Antenna Book Vol 1"
+  provenance: MEASURED
+  applies_to: config-a
+  measured_on: "full-size quarter-wave monopole over perfect ground"
+  precision: "3 significant figures as published"
+  transfers: "not applicable to config-b; a loaded whip has its own figure"
+  sections: ["3.1", "3.2"]
+
+- id: rrad-17ft-40m
+  value: "5.8"
+  unit: ohm
+  source: "ARRL Antenna Book Vol 1 short-whip fit, Rr = 273(l*f)^2 x 1e-8"
+  provenance: MEASURED
+  applies_to: config-b
+  measured_on: "17 ft whip at 0.124 lambda on 40 m"
+  precision: "2 significant figures; the fit is stated for l < 0.1 lambda and 40 m is past that"
+  transfers: "no"
+  sections: ["3.3"]
+  caveat: "corroborated by Sevick QST 3/1973 measurements at 5.5 and 7.5 ohm bracketing it"
+
+- id: rrad-25ft-40m
+  value: "16.4"
+  unit: ohm
+  source: "tools/nec_model.py, NEC-2 over perfect ground (the ARRL Vol 3 fit gives 12.6 but is stated for l < 0.1 lambda; corrected 2026-10-03)"
+  provenance: MODELLED
+  applies_to: config-b
+  measured_on: "25 ft whip at 0.182 lambda on 40 m"
+  precision: "3 significant figures"
+  transfers: "no"
+  sections: ["9.1"]
+
+# ---------------------------------------------------------------- ground systems
+- id: radials-onground-vs-elevated
+  value: "-5.19"
+  unit: dB
+  source: "N6LF QEX Mar/Apr 2009 Part 3, Table 4"
+  provenance: MEASURED
+  applies_to: config-a
+  measured_on: "full-size 34 ft vertical at 7.2 MHz"
+  precision: "as published, 3 significant figures"
+  transfers: "conservative to config-b: section 6.3 measures that shorter antennas gain MORE from a ground system"
+  sections: ["2", "6.8"]
+  displayed_as: "section 8.4 rounds it to 5.2 dB in the ledger table"
+
+- id: radial-pattern-skew
+  value: "0.77"
+  unit: dB
+  source: "N6LF QEX Mar/Apr 2009 Part 3, Table 3"
+  provenance: MODELLED
+  applies_to: config-a
+  measured_on: "full-size 34 ft vertical, NEC"
+  precision: "as published"
+  transfers: "UNKNOWN - this is pattern asymmetry, not ground loss, so the section 6.3 argument does NOT cover it"
+  sections: ["2", "6.4", "8.4"]
+  caveat: "0.77 toward the radial, 3.34 away; peak gain barely moves"
+
+- id: four-elevated-equals-64-onground
+  value: "0.2"
+  unit: dB
+  source: "N6LF QST Mar 2010"
+  provenance: MEASURED
+  applies_to: config-a
+  measured_on: "full-size quarter-wave vertical, four elevated radials at 48 in"
+  precision: "1 significant figure as published"
+  transfers: "conservative to config-b"
+  sections: ["6.8"]
+
+- id: ground-system-worth-by-antenna
+  value: "2.6"
+  unit: dB
+  source: "N6LF, 0 to 64 radials at 7.2 MHz"
+  provenance: MEASURED
+  applies_to: config-a
+  measured_on: "full-size quarter-wave vertical"
+  precision: "2 significant figures"
+  transfers: "config-b gains MORE: the same source measures nearly 6 dB for a 40 m mobile whip"
+  sections: ["3.2", "6.3"]
+
+- id: radial-slope-shallow
+  value: "-0.47"
+  unit: dB
+  source: "N6LF QEX Mar/Apr 2009 Part 3, Table 4"
+  provenance: MEASURED
+  applies_to: config-a
+  measured_on: "four radials, base at ground, tips at 48 in, 35 ft radials"
+  precision: "as published"
+  transfers: "unstated"
+  sections: ["6.8"]
+  caveat: "the 6.6 degree angle is DERIVED from N6LF's stated 35 ft radials, not measured"
+
+- id: radial-slope-gullwing
+  value: "-0.65"
+  unit: dB
+  source: "N6LF QEX Mar/Apr 2009 Part 3, Table 4; 45 deg stated in ARRL Vol 1 Fig 3.28C"
+  provenance: MEASURED
+  applies_to: config-a
+  measured_on: "four radials, 45 degree gullwing"
+  precision: "as published"
+  transfers: "unstated"
+  sections: ["6.8"]
+
+- id: screen-max-gain
+  value: "2.8"
+  unit: dB
+  source: "ARRL Antenna Book Vol 1 Figure 3.19"
+  provenance: MODELLED
+  applies_to: config-a
+  measured_on: "quarter-wave vertical, 3.5 MHz, 0.005/13 ground, computed from Rg and Rr"
+  precision: "absolute values read from a figure, +/- 0.2 dB; the DELTAS are exact from the body text"
+  transfers: "config-b gains far more: the h=0.05 lambda curve starts near -8.5 dB"
+  sections: ["6.10"]
+  caveat: "this is the ceiling that makes the one-S-unit magic-carpet claim impossible on config-a"
+
+- id: radial-detune-vs-height
+  value: "-4.5%"
+  unit: percent
+  source: "tools/radial_flat.py --height (NEC-2 Sommerfeld, validated against N6LF QEX Mar/Apr 2012 Fig 5 to 0.4%)"
+  provenance: MODELLED
+  applies_to: config-a
+  measured_on: "40 m ground plane, whip = radial, radials flat at 0.5-5 ft, average soil; 1, 2 and 4 radials"
+  precision: "modelled; -4.5% is one radial at 0.5 ft, -2.2% two, about 0 with four"
+  transfers: "trend to config-b; the exact figure belongs to the symmetric geometry"
+  sections: ["6.13"]
+  caveat: "CORRECTED 2026-10-03. An earlier entry gave -9% to -12% from N6LF Fig 5, which is a LOW HORIZONTAL DIPOLE, not a ground plane (its caption: 'Dipole half-length for resonance'). Height dominates; soil is under 1%."
+
+# ---------------------------------------------------------------- feedline and matching
+- id: coax-attenuation
+  value: "1.20"
+  unit: dB/100ft
+  source: "ARRL Antenna Book Vol 3, Table 23.4 (Donovan W3LPL, 2008)"
+  provenance: MEASURED
+  applies_to: any
+  measured_on: "RG-58 at 7.1 MHz, tabulated at amateur band frequencies"
+  precision: "as published"
+  transfers: "n/a"
+  sections: []
+  displayed_as: "section 4.5 shows percent-of-power lost for 25/50 ft runs, computed from this"
+  caveat: "cross-checked against a fit to the RSGB 1985 table, agrees within 4%"
+
+- id: tuner-loss-spread
+  value: "8.3"
+  unit: dB
+  source: "Hallas W1ZR, ARRL Guide to Antenna Tuners, Table 4-1"
+  provenance: MEASURED
+  applies_to: any
+  measured_on: "one load, a 57.5 ft random wire fed against ground: 25.6 ohm + 100 ohm capacitive at 3.7 MHz, ten T-network tunings"
+  precision: "as published; Hallas notes some values would not be realizable at 3.7 MHz"
+  transfers: "n/a"
+  sections: ["5.5"]
+  caveat: "every setting reads 1:1 - this is the package's central evidence"
+
+- id: efhw-25ft-low-angle
+  value: "-13.3"
+  unit: dB
+  source: "author calculation, F(theta) = sin(2 pi h/lambda sin theta)"
+  provenance: MATH
+  applies_to: any
+  measured_on: "horizontal wire at 0.18 lambda, 10 degree takeoff, against its own overhead peak (corrected 2026-10-03: was normalised to F=1, 0.8 dB low)"
+  precision: "exact arithmetic on the standard ground-reflection form"
+  transfers: "n/a"
+  sections: ["9.3"]
+
+# ---------------------------------------------------------------- element lengths
+- id: quarter-wave-formula
+  value: "234"
+  unit: ft-MHz
+  source: "standard amateur practice"
+  provenance: MATH
+  applies_to: any
+  measured_on: "resonant quarter-wave ELEMENT"
+  precision: "a starting length, not a resonant length: NEC gives +1% and KJ6ER +3 to +19%"
+  transfers: "n/a"
+  sections: ["3.1", "6.13"]
+  caveat: "984/f is the separate figure for DISTANCES in wavelengths; never mix them"
+
+- id: precut-radial-20m
+  value: "16.5"
+  unit: ft
+  source: "KJ6ER POTA PERformer, 4NEC2; corroborated by Buddipole VersaTee"
+  provenance: MODELLED
+  applies_to: config-a
+  measured_on: "two elevated radials, feedpoint 5-6 ft, radial ends ~20 in"
+  precision: "0.1 ft as published; belongs to THAT geometry"
+  transfers: "high bands shift most if your feedpoint height differs"
+  sections: ["6.13"]
+
+# ---------------------------------------------------------------- safety
+- id: radial-tip-voltage
+  value: "1800"
+  unit: V RMS
+  source: "ARRL Antenna Book Vol 1, Figure 3.27"
+  provenance: MODELLED
+  applies_to: config-a
+  measured_on: "four elevated radials, 3.5 MHz, 1500 W, 8 ft high, 69.7 ft radials, full-size lambda/4"
+  precision: "plotted peak, read from the figure; the prose says 'nearly 2000' which is the axis top"
+  transfers: "a short loaded whip draws MORE base current for the same power, so its voltages are HIGHER"
+  sections: ["8.3"]
+  caveat: "rows for 1-3 radials are EXTRAPOLATED below the measured range and the error direction is unknown"
+
+# ---------------------------------------------------------------- materials
+- id: oxide-film-thickness
+  value: "3"
+  unit: nm
+  source: "Fridman, Plasma Chemistry"
+  provenance: MEASURED
+  applies_to: any
+  measured_on: "native oxide on aluminium in air"
+  precision: "ORDER OF MAGNITUDE ONLY - the source says 'about 3 nm'"
+  transfers: "n/a"
+  sections: ["6.12"]
+  caveat: "derived capacitance must be stated as ~10 uF / a milliohm or two, never to 3 figures"
+
+- id: steel-permeability-hf
+  value: "400"
+  unit: mu_r
+  source: "Clayton Paul, Introduction to EMC 2nd ed, Review Exercise 10.2"
+  provenance: DERIVED
+  applies_to: any
+  measured_on: "stainless steel skin depth 0.82 mils at 1 MHz, inverted for mu_r"
+  precision: "1 significant figure; the literature spans 1 to 400"
+  transfers: "does not settle mild steel"
+  sections: ["7.4"]
+  caveat: "this document's steel figures use mu_r=100 and are therefore CONSERVATIVE"
+
+- id: s-unit
+  value: "6"
+  unit: dB
+  source: "IARU Region 1 Technical Recommendation R.1"
+  provenance: STANDARD
+  applies_to: any
+  measured_on: "definition"
+  precision: "exact by definition"
+  transfers: "n/a"
+  sections: ["2.1"]
