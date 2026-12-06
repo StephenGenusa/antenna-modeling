@@ -2,6 +2,18 @@
 
 > **An experimental engineering, research, and software project** exploring how far automated primary-source RF research, Sommerfeld-fixed NEC-2 antenna modeling, and self-contained offline tooling can be pushed to analyze real portable HF antennas — and to produce a complete, verifiable set of field and reference deliverables from a single dataset.
 
+**Try it live:** **[Open the Interactive Portable HF Antenna Designer](https://stephengenusa.github.io/antenna-modeling/)** *(hosted directly from `build/antenna-designer.html` — or download it and run 100% offline from disk/USB).*
+
+<p align="center">
+  <a href="https://stephengenusa.github.io/antenna-modeling/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/designer-hero-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/designer-hero-light.png">
+      <img alt="Portable HF Antenna Interactive Designer showing 20 m vertical controls, KPI strip, scale drawing, Signal Budget, S-meter, and RF power loss breakdown" src="assets/designer-hero-light.png" width="100%">
+    </picture>
+  </a>
+</p>
+
 ---
 
 ## What This Experiment Is
@@ -37,7 +49,9 @@ This repository started as an experiment across four areas:
 
 ## Quick Start: Open or Rebuild the Designer
 
-**Download and open:** [build/antenna-designer.html](build/antenna-designer.html) is pre-built and checked in — download it and open it directly in any modern browser (completely offline, from disk or USB).
+**Try online:** Open the live interactive designer at **[stephengenusa.github.io/antenna-modeling](https://stephengenusa.github.io/antenna-modeling/)**.
+
+**Run offline:** [build/antenna-designer.html](build/antenna-designer.html) is pre-built and checked in — download it and open it directly in any modern browser (zero network requests, runs from disk or USB).
 
 **Rebuild from source:** Requires only **Python 3** (no PyNEC or SQLite databases needed — it compiles directly from the checked-in rev-4 lookup tables in `tools/`):
 
@@ -103,6 +117,7 @@ portable-verticals-club-talk.pptx / build_deck.py  Club presentation deck and ge
 GROUND_LOSS_INFO.md             Near-field vs. far-field ground loss & Fresnel-zone explainer
 research/                       Research notes, measurements, and claims ledger
 build/antenna-designer.html     Pre-built self-contained offline interactive designer (other build/ outputs gitignored)
+assets/                         README preview screenshots (light & dark themes)
 ```
 
 ---
